@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T17:28:47.226Z",
+  "generatedAt": "2026-11-30T20:09:52.355Z",
   "collections": [
     {
       "id": "woellhof-maps",
@@ -9243,7 +9243,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/435%2Fimage-service-maps-0038-0001-b849d767-5db9-4038-a3f0-810e5a9690fc.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/435%2Fimage-service-maps-0038-0001-b849d767-5db9-4038-a3f0-810e5a9690fc.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/4bdd7c48b6016077",
+              "annotationId": "https://annotations.allmaps.org/maps/a2556bce108bea31",
               "hasMap": null,
               "notes": ""
             }
@@ -9610,7 +9610,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/167%2Fimage-service-maps-0011-0001-ba70f56d-c69c-4d80-bedb-09bf810b9336.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/167%2Fimage-service-maps-0011-0001-ba70f56d-c69c-4d80-bedb-09bf810b9336.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/bc5db17bca88df0d",
+              "annotationId": "https://annotations.allmaps.org/maps/1d6341e8cfca48ea",
               "hasMap": true,
               "notes": ""
             }
@@ -10397,7 +10397,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/c40%2Fimage-service-maps-0078-0001-90e5f894-96d1-4971-a09f-5b6de4f69a46.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/c40%2Fimage-service-maps-0078-0001-90e5f894-96d1-4971-a09f-5b6de4f69a46.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/7a30fbf7bcf077cb",
+              "annotationId": "https://annotations.allmaps.org/maps/d119fa06589ebcff",
               "hasMap": null,
               "notes": ""
             },
@@ -10838,7 +10838,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/c4d%2Fimage-service-maps-0133-0001-b1f32299-ff33-4e46-9cfc-0fadd21d8e22.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/c4d%2Fimage-service-maps-0133-0001-b1f32299-ff33-4e46-9cfc-0fadd21d8e22.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/fb22adbe988bc2a3",
+              "annotationId": "https://annotations.allmaps.org/maps/bcc244d338432c29",
               "hasMap": null,
               "notes": ""
             }
@@ -11750,7 +11750,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/0a7%2Fimage-1607542-a-8cf2ec98-1b40-49a5-8339-101ba96580a0.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/0a7%2Fimage-1607542-a-8cf2ec98-1b40-49a5-8339-101ba96580a0.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/5f08df6cfa4214f2",
+              "annotationId": "https://annotations.allmaps.org/maps/36cda482d9f723b1",
               "hasMap": true,
               "notes": ""
             },
@@ -12205,7 +12205,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/bde%2Fimage-5680176-2c7336f1-d530-47c1-95a4-848ad0c76f9e.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/bde%2Fimage-5680176-2c7336f1-d530-47c1-95a4-848ad0c76f9e.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/9edbe90f3c553b18",
+              "annotationId": "https://annotations.allmaps.org/maps/c10380fa68d3cc4b",
               "hasMap": true,
               "notes": ""
             }
@@ -12568,7 +12568,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/789%2Fimage-5828242-56164129-f472-43ba-822b-6954fa0e66be.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/789%2Fimage-5828242-56164129-f472-43ba-822b-6954fa0e66be.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/ec864a30aeaea4ca",
+              "annotationId": "https://annotations.allmaps.org/maps/88a991f89ef039b6",
               "hasMap": true,
               "notes": ""
             }
@@ -47104,8 +47104,8 @@
               "label": "Page 25 of Philadelphia folio : Norristown, Germantown, Chester, and Philadelphia quadrangles, Pennsylvania-New Jersey-Delaware",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/10f%2Fimage-162page25-d4f76012-6a6a-4933-baa2-c63f0df468ca.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/10f%2Fimage-162page25-d4f76012-6a6a-4933-baa2-c63f0df468ca.jp2",
-              "georeferenced": false,
-              "annotationId": null,
+              "georeferenced": true,
+              "annotationId": "https://annotations.allmaps.org/maps/61b14eb9188f40ac",
               "hasMap": null,
               "notes": ""
             },
@@ -47114,8 +47114,8 @@
               "label": "Page 26 of Philadelphia folio : Norristown, Germantown, Chester, and Philadelphia quadrangles, Pennsylvania-New Jersey-Delaware",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/721%2Fimage-162page26-9a06114c-347f-4c09-81a1-4af4fa3585aa.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/721%2Fimage-162page26-9a06114c-347f-4c09-81a1-4af4fa3585aa.jp2",
-              "georeferenced": false,
-              "annotationId": null,
+              "georeferenced": true,
+              "annotationId": "https://annotations.allmaps.org/maps/064c7909a0ff0cad",
               "hasMap": null,
               "notes": ""
             },
@@ -47124,8 +47124,8 @@
               "label": "Page 27 of Philadelphia folio : Norristown, Germantown, Chester, and Philadelphia quadrangles, Pennsylvania-New Jersey-Delaware",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/c2b%2Fimage-162page27-cff7063e-fce4-4cb1-8d5a-3012c4f2dc5a.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/c2b%2Fimage-162page27-cff7063e-fce4-4cb1-8d5a-3012c4f2dc5a.jp2",
-              "georeferenced": false,
-              "annotationId": null,
+              "georeferenced": true,
+              "annotationId": "https://annotations.allmaps.org/maps/5682d5fa851752de",
               "hasMap": null,
               "notes": ""
             },
@@ -47134,8 +47134,8 @@
               "label": "Page 28 of Philadelphia folio : Norristown, Germantown, Chester, and Philadelphia quadrangles, Pennsylvania-New Jersey-Delaware",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/680%2Fimage-162page28-8694211f-b1fd-404d-955e-7b151ec92462.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/680%2Fimage-162page28-8694211f-b1fd-404d-955e-7b151ec92462.jp2",
-              "georeferenced": false,
-              "annotationId": null,
+              "georeferenced": true,
+              "annotationId": "https://annotations.allmaps.org/maps/8ab809e4beb1cd30",
               "hasMap": null,
               "notes": ""
             },
@@ -47174,8 +47174,8 @@
               "label": "Page 32 of Philadelphia folio : Norristown, Germantown, Chester, and Philadelphia quadrangles, Pennsylvania-New Jersey-Delaware",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/e1b%2Fimage-162page32-1402dde8-5bd8-4754-83ec-d78dd597f794.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/e1b%2Fimage-162page32-1402dde8-5bd8-4754-83ec-d78dd597f794.jp2",
-              "georeferenced": false,
-              "annotationId": null,
+              "georeferenced": true,
+              "annotationId": "https://annotations.allmaps.org/maps/897c0fb75c68852a",
               "hasMap": null,
               "notes": ""
             },
@@ -61269,7 +61269,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/445%2Fimage-utf-8-map-cuba-cia-1992a-front-801755-327900b6-7045-4b77-a25e-1090f7432ad8.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/445%2Fimage-utf-8-map-cuba-cia-1992a-front-801755-327900b6-7045-4b77-a25e-1090f7432ad8.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/3d3e361416d89f6c",
+              "annotationId": "https://annotations.allmaps.org/maps/b13e79e526da3edb",
               "hasMap": null,
               "notes": ""
             },
@@ -61296,7 +61296,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/1ff%2Fimage-utf-8-map-cuba-cia-1977-1bb2c8cb-9c75-493a-a6f2-a84ac771d93e.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/1ff%2Fimage-utf-8-map-cuba-cia-1977-1bb2c8cb-9c75-493a-a6f2-a84ac771d93e.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/c0e3614c4d1e65c9",
+              "annotationId": "https://annotations.allmaps.org/maps/14e193501f74dd68",
               "hasMap": null,
               "notes": ""
             }
@@ -61313,7 +61313,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/f52%2Fimage-utf-8-map-cuba-rand-1905-5d35d759-ebc9-4f0f-a281-d0ac1468f336.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/f52%2Fimage-utf-8-map-cuba-rand-1905-5d35d759-ebc9-4f0f-a281-d0ac1468f336.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/711da896bb400965",
+              "annotationId": "https://annotations.allmaps.org/maps/e47600fd77709b25",
               "hasMap": null,
               "notes": ""
             }
@@ -61347,7 +61347,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/520%2Fimage-utf-8-map-cuba-rand-1898-52a8de0f-f05d-44c1-b5f3-8713ccac251f.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/520%2Fimage-utf-8-map-cuba-rand-1898-52a8de0f-f05d-44c1-b5f3-8713ccac251f.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/0595ba253ddd0fe0",
+              "annotationId": "https://annotations.allmaps.org/maps/045fcb2c11135823",
               "hasMap": null,
               "notes": ""
             }
@@ -61442,7 +61442,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/fb4%2Fimage-utf-8-map-cuba-cia-1969-317b4220-700a-4966-a584-43f2f9af9e49.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/fb4%2Fimage-utf-8-map-cuba-cia-1969-317b4220-700a-4966-a584-43f2f9af9e49.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/1fae1ff56a1e0a19",
+              "annotationId": "https://annotations.allmaps.org/maps/1333d6ab3d9e085a",
               "hasMap": null,
               "notes": ""
             }
@@ -61564,7 +61564,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/840%2Fimage-utf-8-kriegsschauplatzkarte-20cuba-d15a5e1e-10c2-4459-81a3-58289af40ab9.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/840%2Fimage-utf-8-kriegsschauplatzkarte-20cuba-d15a5e1e-10c2-4459-81a3-58289af40ab9.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/0099a0f57d1bcb34",
+              "annotationId": "https://annotations.allmaps.org/maps/5102bde456b77c0f",
               "hasMap": null,
               "notes": ""
             },
@@ -61627,7 +61627,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/ee8%2Fimage-utf-8-map-cuba-colton-1898-93090cce-9928-4a49-865f-68388a3b39e7.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/ee8%2Fimage-utf-8-map-cuba-colton-1898-93090cce-9928-4a49-865f-68388a3b39e7.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/cde1ce159bd3d896",
+              "annotationId": "https://annotations.allmaps.org/maps/2a474159539fe556",
               "hasMap": null,
               "notes": ""
             }
@@ -62412,7 +62412,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/0f6%2Fimage-utf-8-map-cuba-esso-1956-front-e81c5803-96e5-4687-bb81-6b8e9af39d42.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/0f6%2Fimage-utf-8-map-cuba-esso-1956-front-e81c5803-96e5-4687-bb81-6b8e9af39d42.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/e85948ccf708bcb9",
+              "annotationId": "https://annotations.allmaps.org/maps/b3fcfed6a3ba5d7b",
               "hasMap": null,
               "notes": ""
             },
@@ -62493,7 +62493,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/e1a%2Fimage-utf-8-map-cuba-official-war-map-1898-west-indies-be0b0ae4-bdc4-4aec-93da-7e96b5d687f1.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/e1a%2Fimage-utf-8-map-cuba-official-war-map-1898-west-indies-be0b0ae4-bdc4-4aec-93da-7e96b5d687f1.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/b4cb6504e76f95e6",
+              "annotationId": "https://annotations.allmaps.org/maps/fc38d3764d463cb6",
               "hasMap": null,
               "notes": ""
             }
@@ -64596,7 +64596,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/240%2Fimage-5386735-a-f3a80cda-f934-44c5-8ea6-76c793ed5d19.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/240%2Fimage-5386735-a-f3a80cda-f934-44c5-8ea6-76c793ed5d19.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/2790fcb28d639b31",
+              "annotationId": "https://annotations.allmaps.org/maps/facfb873abb3185e",
               "hasMap": null,
               "notes": ""
             },
@@ -65833,7 +65833,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/7c9%2Fimage-5376556-a-6027d110-faf5-4eaf-96a0-9ccc3855c675.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/7c9%2Fimage-5376556-a-6027d110-faf5-4eaf-96a0-9ccc3855c675.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/77d618b0e3590e89",
+              "annotationId": "https://annotations.allmaps.org/maps/fcc3647e3a02c4b2",
               "hasMap": true,
               "notes": ""
             },
