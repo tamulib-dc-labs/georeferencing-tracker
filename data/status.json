@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T08:53:28.928Z",
+  "generatedAt": "2026-12-04T15:53:23.403Z",
   "collections": [
     {
       "id": "woellhof-maps",
@@ -270,7 +270,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/e93eea73-e10a-4581-8766-86ae97b1aa8b/metadata/iiifmanifest/default.jsonld",
-          "label": "Africa, prepapred for the study of geography",
+          "label": "L'Afrique, dressée pour l'étude de la géographie = Africa, prepapred for the study of geography",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/e93eea73-e10a-4581-8766-86ae97b1aa8b/iiif/canvas/p1",
@@ -422,7 +422,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/b5a7f445-3dad-4768-998a-e01ed1aace12/metadata/iiifmanifest/default.jsonld",
-          "label": "Americæ nova tabula / auct: Guiljelmo Blaeuw",
+          "label": "Americæ nova tabula",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/b5a7f445-3dad-4768-998a-e01ed1aace12/iiif/canvas/p1",
@@ -1477,7 +1477,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/e3e578ff-61cb-45fd-bf8a-a3157e2eb091/metadata/iiifmanifest/default.jsonld",
-          "label": "Caletensivm et Bononiensivm ditionis accvrata delineatio / descripta & edita a Nicolao Nicolai Delphinate, Parisijs 1558…",
+          "label": "Caletensivm et Bononiensivm ditionis accvrata delineatio [1598] = Detailed outline of the domain of Calais and Bonn",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/e3e578ff-61cb-45fd-bf8a-a3157e2eb091/iiif/canvas/p1",
@@ -1828,7 +1828,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/7dc55c66-bbab-4741-8776-92ca863e94cf/metadata/iiifmanifest/default.jsonld",
-          "label": "City of Nördlingen, 1549",
+          "label": "Die Stat Nordlingen, M.D.XLIX = City of Nördlingen, 1549",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/7dc55c66-bbab-4741-8776-92ca863e94cf/iiif/canvas/p1",
@@ -2098,7 +2098,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/2e68a670-129a-4ac5-8b59-d11a2cdca4cc/metadata/iiifmanifest/default.jsonld",
-          "label": "County of Namur",
+          "label": "Namurcum comitatus. = County of Namur",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/2e68a670-129a-4ac5-8b59-d11a2cdca4cc/iiif/canvas/p1",
@@ -2371,7 +2371,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/3151cb02-b756-454c-a818-24a0da694062/metadata/iiifmanifest/default.jsonld",
-          "label": "Detailed outline of the domain of Calais and Bonn",
+          "label": "Caletensivm et Bononiensivm ditionis accvrata delineatio [1579] = Detailed outline of the domain of Calais and Bonn",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/3151cb02-b756-454c-a818-24a0da694062/iiif/canvas/p1",
@@ -2964,7 +2964,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/b87223b0-8f81-477f-ae12-b2eba726ea6f/metadata/iiifmanifest/default.jsonld",
-          "label": "Estados unidos dela America Septenl. : parte de la Florida y el Canada",
+          "label": "Estados unidos dela America Septenl : parte de la Florida y el Canada",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/b87223b0-8f81-477f-ae12-b2eba726ea6f/iiif/canvas/p1",
@@ -3375,7 +3375,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/ec0a2cf2-9fcf-4390-9dc1-fb844647d57d/metadata/iiifmanifest/default.jsonld",
-          "label": "Galliae regni potentiss nova descriptio / Joanne Joliveto auctore",
+          "label": "Galliae regni potentiss nova descriptio",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/ec0a2cf2-9fcf-4390-9dc1-fb844647d57d/iiif/canvas/p1",
@@ -3550,7 +3550,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/8a98aef8-2b1a-41d3-a9ad-02b39b284513/metadata/iiifmanifest/default.jsonld",
-          "label": "Germaniæ Cisrhenanæ ut inter I. Cæsaris et Traiani fuit Imperia fuit, Scaldis item Mosæ ac Rheni ostiorum antiqua descriptio",
+          "label": "Germaniæ Cisrhenanæ ut inter I Cæsaris et Traiani fuit Imperia fuit, Scaldis item Mosæ ac Rheni ostiorum antiqua descriptio",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/8a98aef8-2b1a-41d3-a9ad-02b39b284513/iiif/canvas/p1",
@@ -3567,7 +3567,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/a3306ffd-92c2-4346-a9f2-f358eb097038/metadata/iiifmanifest/default.jsonld",
-          "label": "Germaniae veteris, typus / ex conatibus geographicis Abrahami Ortelii",
+          "label": "Germaniae veteris, typus",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/a3306ffd-92c2-4346-a9f2-f358eb097038/iiif/canvas/p1",
@@ -3790,7 +3790,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/a6dd329b-4ddf-4ecd-8a41-fa16cb92e81d/metadata/iiifmanifest/default.jsonld",
-          "label": "Hassiae descriptio / Ioanne Dryandro avctore. Holsatiae descrip / Marcus Iordanus Holsatus describeb.",
+          "label": "Hassiae descriptio",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/a6dd329b-4ddf-4ecd-8a41-fa16cb92e81d/iiif/canvas/p1",
@@ -4013,7 +4013,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/c12fa8e6-fd84-4ef4-b704-e91a89ff4f9d/metadata/iiifmanifest/default.jsonld",
-          "label": "Hvngariae descriptio / Wolfgango Lazio auct.",
+          "label": "Hvngariae descriptio",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/c12fa8e6-fd84-4ef4-b704-e91a89ff4f9d/iiif/canvas/p1",
@@ -4360,7 +4360,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/8ed581ad-03ee-42a5-bd95-4c700dd1901c/metadata/iiifmanifest/default.jsonld",
-          "label": "L'Isle de France : Parisiensis agri descrip. / Fr. Guilloterius Biturix Viu. describebat, et CL. V. Petro Pithoeo I.C. dedicabat",
+          "label": "L'Isle de France : Parisiensis agri descrip.",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/8ed581ad-03ee-42a5-bd95-4c700dd1901c/iiif/canvas/p1",
@@ -4414,7 +4414,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/44f9a867-7a43-47ea-a73e-634de9ba673c/metadata/iiifmanifest/default.jsonld",
-          "label": "La principauté d'Orange et comtat de Venaissin / Evert Sijmons Z. Hamers Veldt sculp.",
+          "label": "La principauté d'Orange et comtat de Venaissin",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/44f9a867-7a43-47ea-a73e-634de9ba673c/iiif/canvas/p1",
@@ -4710,7 +4710,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/c03d1da6-11b2-451a-852b-3dd58daa6f77/metadata/iiifmanifest/default.jsonld",
-          "label": "Leodiensis Dioecesis typvs / cum gratia et privilegio decennali, A. Ort.",
+          "label": "Leodiensis Dioecesis typvs",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/c03d1da6-11b2-451a-852b-3dd58daa6f77/iiif/canvas/p1",
@@ -4747,7 +4747,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/f470e11a-2598-44f3-8563-743123153ad0/metadata/iiifmanifest/default.jsonld",
-          "label": "Leodiensis Dioecesis typvs / cum gratia et privilegio decennali, A. Ort.",
+          "label": "Leodiensis Dioecesis typvs",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/f470e11a-2598-44f3-8563-743123153ad0/iiif/canvas/p1",
@@ -4929,7 +4929,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/c6dde4e5-003d-4f18-b6c4-75d91be3f972/metadata/iiifmanifest/default.jsonld",
-          "label": "Macedonia, Epiro, Livadia, Albania e Ianna / diuise nelle sue parti principali da Giacomo Cantelli da Vignola, su l'esemplare…",
+          "label": "Macedonia, Epiro, Livadia, Albania e Ianna",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/c6dde4e5-003d-4f18-b6c4-75d91be3f972/iiif/canvas/p1",
@@ -5010,7 +5010,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/7f72d181-b0fe-4b97-a17c-9ad11c88c60a/metadata/iiifmanifest/default.jsonld",
-          "label": "Map 9 Europe",
+          "label": "Tabvla IX Evro  = Map 9 Europe",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/7f72d181-b0fe-4b97-a17c-9ad11c88c60a/iiif/canvas/p1",
@@ -5054,7 +5054,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/9fc86992-df19-4f7f-a714-27135c53533e/metadata/iiifmanifest/default.jsonld",
-          "label": "Map nine Asia",
+          "label": "Tabula nona Asiæ = Map nine Asia",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/9fc86992-df19-4f7f-a714-27135c53533e/iiif/canvas/p1",
@@ -5297,7 +5297,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/9bc355a8-c06f-46c0-b251-8f70daf6c162/metadata/iiifmanifest/default.jsonld",
-          "label": "Mexicum in hac forma in lucem / edebat Ioannes Baptista Nicolosivs S.T.D.",
+          "label": "Mexicum in hac forma in lucem [Copy 4]",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/9bc355a8-c06f-46c0-b251-8f70daf6c162/iiif/canvas/p1",
@@ -5324,7 +5324,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/0ec5e81f-c201-402c-ae11-78258d0efa08/metadata/iiifmanifest/default.jsonld",
-          "label": "Mexicum in hac forma in lucem / edebat Ioannes Baptista Nicolosivs S.T.D.",
+          "label": "Mexicum in hac forma in lucem [Copy 3]",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/0ec5e81f-c201-402c-ae11-78258d0efa08/iiif/canvas/p1",
@@ -5351,7 +5351,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/bcb3376c-5569-4529-9206-ec1e660dd2d6/metadata/iiifmanifest/default.jsonld",
-          "label": "Mexicum in hac forma in lucem / edebat Ioannes Baptista Nicolosivs S.T.D.",
+          "label": "Mexicum in hac forma in lucem [Copy 2]",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/bcb3376c-5569-4529-9206-ec1e660dd2d6/iiif/canvas/p1",
@@ -5378,7 +5378,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/575a9295-db6e-49ab-9782-9aecf205ff78/metadata/iiifmanifest/default.jsonld",
-          "label": "Mexicum in hac forma in lucem / edebat Ioannes Baptista Nicolosivs S.T.D.",
+          "label": "Mexicum in hac forma in lucem [Copy 1]",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/575a9295-db6e-49ab-9782-9aecf205ff78/iiif/canvas/p1",
@@ -5735,7 +5735,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/bda3d733-1215-48f5-9811-fc3283665103/metadata/iiifmanifest/default.jsonld",
-          "label": "New map of the Rhine Provinces",
+          "label": "Tabula noua Prouinciarum Rheni. = New map of the Rhine Provinces",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/bda3d733-1215-48f5-9811-fc3283665103/iiif/canvas/p1",
@@ -5772,7 +5772,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/5ce76d02-e2db-4fa2-b6d4-12c5d0422e43/metadata/iiifmanifest/default.jsonld",
-          "label": "New Mexico, with the northern part of old, or, New Spain",
+          "label": "Le Nouveau Mexique, avec la partie septentrionale de l'ancien, ou, de la Nouvelle Espagne = New Mexico, with the northern part…",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/5ce76d02-e2db-4fa2-b6d4-12c5d0422e43/iiif/canvas/p1",
@@ -5917,7 +5917,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/5382d9b6-84cb-4650-b12d-4da5b65a800d/metadata/iiifmanifest/default.jsonld",
-          "label": "Nouveau Mexique, Louisiane, Canada, et les Etats Unis / par M. Brion",
+          "label": "Nouveau Mexique, Louisiane, Canada, et les Etats Unis",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/5382d9b6-84cb-4650-b12d-4da5b65a800d/iiif/canvas/p1",
@@ -6507,7 +6507,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/39179fbc-4a0c-4686-b54a-7f76956e07dc/metadata/iiifmanifest/default.jsonld",
-          "label": "Picardiae, Belgicæ regionis descriptio. / Joanne Surhonio auctore",
+          "label": "Picardiae, Belgicæ regionis descriptio",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/39179fbc-4a0c-4686-b54a-7f76956e07dc/iiif/canvas/p1",
@@ -6824,7 +6824,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/2b38aaba-7b0b-413b-a1a8-d5cce7586b0a/metadata/iiifmanifest/default.jsonld",
-          "label": "Regni Neapolitani verissima secundum antiquorum et recentiorum traditionem descriptio / Pyrrho Ligorio auct.",
+          "label": "Regni Neapolitani verissima secundum antiquorum et recentiorum traditionem descriptio",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/2b38aaba-7b0b-413b-a1a8-d5cce7586b0a/iiif/canvas/p1",
@@ -6952,7 +6952,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/155f4fbe-b90d-487b-a426-cea665eb541f/metadata/iiifmanifest/default.jsonld",
-          "label": "Rouen, is one of the first cities of the Kingdom of France, large, well populated, very commercial, famous sea port, located in…",
+          "label": "Rouen, est une des premières villes du Royaume de France, Grande bien peuplée, très marchande, fameux port de Mer, située dans…",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/155f4fbe-b90d-487b-a426-cea665eb541f/iiif/canvas/p1",
@@ -7033,7 +7033,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/2b0f4736-fd11-42a3-aff2-e6b3d5870f45/metadata/iiifmanifest/default.jsonld",
-          "label": "Saltzburg archiepiscopatus, et Carinthia ducatus / auct. Ger. Mercatore",
+          "label": "Saltzburg archiepiscopatus, et Carinthia ducatus",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/2b0f4736-fd11-42a3-aff2-e6b3d5870f45/iiif/canvas/p1",
@@ -7215,7 +7215,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/0a5535c7-06f9-4c76-92bf-db590eea2da3/metadata/iiifmanifest/default.jsonld",
-          "label": "Schwaben und Bayerlandt, darbey auch begriffen der Otenwald, Nortgow, ec.",
+          "label": "Schwaben und Bayerlandt, darbey auch begriffen der Otenwald, Nortgow, ec",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/0a5535c7-06f9-4c76-92bf-db590eea2da3/iiif/canvas/p1",
@@ -8698,7 +8698,7 @@
         },
         {
           "id": "https://digitalcollections.library.tamu.edu/do/a9bdb586-3e3d-42a3-aa03-7ecb2f64a08c/metadata/iiifmanifest/default.jsonld",
-          "label": "Whole of France, in ancient times has been called Gallia Narbonensis, Lugdunensis, Belgica and Celtica",
+          "label": "Das gantz Franckreich, so vor zeiten Gallia Narbonensis, Lugdunensis, Belgica vnd Celtica ist genent worden = Whole of France,…",
           "canvases": [
             {
               "id": "https://digitalcollections.library.tamu.edu/do/a9bdb586-3e3d-42a3-aa03-7ecb2f64a08c/iiif/canvas/p1",
