@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T15:53:23.403Z",
+  "generatedAt": "2026-12-07T20:45:05.385Z",
   "collections": [
     {
       "id": "woellhof-maps",
@@ -176,8 +176,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/282%2Fimage-g8300-1715-h6-1101c7e9-6894-497e-af75-f58adb15a999.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/282%2Fimage-g8300-1715-h6-1101c7e9-6894-497e-af75-f58adb15a999.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/8ece39c2f12c197f",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": true,
               "notes": ""
             },
@@ -213,8 +213,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/4b4%2Fimage-g5672-m4-1594-o77-a-98fbb711-8b22-42ce-bb32-fb20c9fbe66c.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/4b4%2Fimage-g5672-m4-1594-o77-a-98fbb711-8b22-42ce-bb32-fb20c9fbe66c.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/483b3a668f095e83",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": true,
               "notes": ""
             },
@@ -277,8 +277,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/1d6%2Fimage-g8200-1786-b74-707f3235-313e-407a-b1bf-05d58ab33526.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/1d6%2Fimage-g8200-1786-b74-707f3235-313e-407a-b1bf-05d58ab33526.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/200b21ccb61b8241",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": true,
               "notes": ""
             },
@@ -341,8 +341,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/414%2Fimage-g5832-p35-1720-h66-edit-3d5a2f08-cb73-4915-8639-b714de372284.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/414%2Fimage-g5832-p35-1720-h66-edit-3d5a2f08-cb73-4915-8639-b714de372284.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/c4e70691c3b0511a",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": true,
               "notes": ""
             }
@@ -520,8 +520,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/ec3%2Fimage-g6014-a5a3-1642-m47-edit-3063c1e6-49b4-47b5-bd5f-58a151fab326.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/ec3%2Fimage-g6014-a5a3-1642-m47-edit-3063c1e6-49b4-47b5-bd5f-58a151fab326.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/8fe212e70dc06be6",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": true,
               "notes": ""
             }
@@ -537,8 +537,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/40a%2Fimage-g6014-a5-1832-b3-d703ff1a-fb24-44ef-9bca-487aa7453da8.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/40a%2Fimage-g6014-a5-1832-b3-d703ff1a-fb24-44ef-9bca-487aa7453da8.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/f6b482149814affd",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             }
@@ -719,8 +719,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/388%2Fimage-g5672-m4-1624-o77-c728e887-6e83-40b4-90a4-5803e8b0d826.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/388%2Fimage-g5672-m4-1624-o77-c728e887-6e83-40b4-90a4-5803e8b0d826.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/16b147fe7fc8e044",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             },
@@ -1245,8 +1245,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/540%2Fimage-g5833-b7-1628-m47a-17029d4e-8d5a-4b0e-b46c-150af568576f.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/540%2Fimage-g5833-b7-1628-m47a-17029d4e-8d5a-4b0e-b46c-150af568576f.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/863ffe1b7d89e13d",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             },
@@ -1393,8 +1393,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/eec%2Fimage-g5833-l7-1642-b52a-edit-14492a9a-52b2-41d5-8767-89e72429e144.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/eec%2Fimage-g5833-l7-1642-b52a-edit-14492a9a-52b2-41d5-8767-89e72429e144.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/88236d7a886d2e8a",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             },
@@ -1612,8 +1612,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/83c%2Fimage-g6563-t6-1587-o77a-9329e7ed-ef4a-4bf2-b39c-34a4baa905f8.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/83c%2Fimage-g6563-t6-1587-o77a-9329e7ed-ef4a-4bf2-b39c-34a4baa905f8.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/3ef0b15867390b86",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             },
@@ -1649,8 +1649,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/62e%2Fimage-g4410-1722-l57-15a65612-f388-44d9-a06a-1df14d2f3063.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/62e%2Fimage-g4410-1722-l57-15a65612-f388-44d9-a06a-1df14d2f3063.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/53ebcb5d4dee0e6b",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             },
@@ -1676,8 +1676,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/278%2Fimage-g5831-p8-1632-s36-7cb3e99a-d648-4f99-be5d-5d6027407894.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/278%2Fimage-g5831-p8-1632-s36-7cb3e99a-d648-4f99-be5d-5d6027407894.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/6916df6219221816",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             },
@@ -2378,8 +2378,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/87f%2Fimage-g5834-c3-1558-o77-1579a-13ea4a24-c724-40e1-b7fb-236cd0580849.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/87f%2Fimage-g5834-c3-1558-o77-1579a-13ea4a24-c724-40e1-b7fb-236cd0580849.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/b04c17ae9fde1054",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             },
@@ -2442,8 +2442,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/fbd%2Fimage-g5702-r5-1598-m86a-c93922c5-1b1c-4a92-b8a9-fa12d91c876c.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/fbd%2Fimage-g5702-r5-1598-m86a-c93922c5-1b1c-4a92-b8a9-fa12d91c876c.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/b9fb8b7c1b9fdedf",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             },
@@ -2634,8 +2634,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/f38%2Fimage-g6014-t68a3-1674-g82-edit-4c9b57b3-17c1-49ad-859b-042bef708ee6.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/f38%2Fimage-g6014-t68a3-1674-g82-edit-4c9b57b3-17c1-49ad-859b-042bef708ee6.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/7bfdd4ed88ee29d0",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             },
@@ -2988,8 +2988,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/8d0%2Fimage-g6770-1618-m47-a-c8dab805-1306-4c2d-9a74-423fb2749a81.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/8d0%2Fimage-g6770-1618-m47-a-c8dab805-1306-4c2d-9a74-423fb2749a81.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/6fa1641ac514893c",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             },
@@ -3015,8 +3015,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/feb%2Fimage-g5700-1595-o77a-d3becb13-ca15-4786-b27e-3a70f781fdde.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/feb%2Fimage-g5700-1595-o77a-d3becb13-ca15-4786-b27e-3a70f781fdde.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/c8d796f4a77bfd37",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             },
@@ -3153,8 +3153,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/d44%2Fimage-g5833-n6-1643-d68a-8f58ca2b-9f6c-4b2d-859d-1ee2aea24cd5.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/d44%2Fimage-g5833-n6-1643-d68a-8f58ca2b-9f6c-4b2d-859d-1ee2aea24cd5.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/f40e0ee1c048ebb9",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             },
@@ -3355,8 +3355,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/cfa%2Fimage-g5722-s1-o77-1624-a-0cf670f7-2a4a-41b0-ab45-afbce2e71733.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/cfa%2Fimage-g5722-s1-o77-1624-a-0cf670f7-2a4a-41b0-ab45-afbce2e71733.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/970db0695751032a",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             },
@@ -3483,8 +3483,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/025%2Fimage-g5672-m4e42-1642-v57-a-8ae389e5-abb2-48f5-8849-707896aa876d.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/025%2Fimage-g5672-m4e42-1642-v57-a-8ae389e5-abb2-48f5-8849-707896aa876d.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/6d88e9c036b3747d",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             },
@@ -3628,8 +3628,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/244%2Fimage-g9112-m4-1792-l66-411d3506-b744-4ce3-8814-c300b9d39947.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/244%2Fimage-g9112-m4-1792-l66-411d3506-b744-4ce3-8814-c300b9d39947.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/1a081db97c67eef6",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             }
@@ -4020,8 +4020,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/0fe%2Fimage-g6500-1595-o77a-f941cd7f-fbe6-402f-8a17-779d246749a2.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/0fe%2Fimage-g6500-1595-o77a-f941cd7f-fbe6-402f-8a17-779d246749a2.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/cb3ddbdc316d2a35",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             },
@@ -4350,8 +4350,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/1bf%2Fimage-g8130-1708-s2-eb37e7bf-3475-4d3b-a2e0-7ce2975a3fbf.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/1bf%2Fimage-g8130-1708-s2-eb37e7bf-3475-4d3b-a2e0-7ce2975a3fbf.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/16ab0f8afccb54d4",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             }
@@ -4653,8 +4653,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/d54%2Fimage-g5833-i3-1635-b62a-45e357fb-374c-4a54-8149-46ffd6ebe655.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/d54%2Fimage-g5833-i3-1635-b62a-45e357fb-374c-4a54-8149-46ffd6ebe655.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/c38a09aa93b30867",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             },
@@ -5044,8 +5044,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/08a%2Fimage-g3301-d5-1889-h6-3919ee2c-dd18-4b7e-aaeb-96b02ff08a8a.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/08a%2Fimage-g3301-d5-1889-h6-3919ee2c-dd18-4b7e-aaeb-96b02ff08a8a.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/c26fe926a2fd94ac",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             }
@@ -5715,8 +5715,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/16f%2Fimage-g7960-1744-t57-36b102cf-fbcb-4adc-a047-2baecd7d9449.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/16f%2Fimage-g7960-1744-t57-36b102cf-fbcb-4adc-a047-2baecd7d9449.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/1121ad99de251787",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             },
@@ -5779,8 +5779,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/ea9%2Fimage-g4410-1780-b66-e8c8e089-b25f-43f4-bcf1-af95cff737e9.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/ea9%2Fimage-g4410-1780-b66-e8c8e089-b25f-43f4-bcf1-af95cff737e9.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/c98452bc681dc971",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             }
@@ -5887,8 +5887,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/b57%2Fimage-g5833-n7-1645-b5a-12621df7-7bd2-4705-bfd3-04ddb8cd3c92.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/b57%2Fimage-g5833-n7-1645-b5a-12621df7-7bd2-4705-bfd3-04ddb8cd3c92.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/731c9de8b4eee3d2",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             },
@@ -6355,8 +6355,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/4c7%2Fimage-g7620-1592-o78a-edit-d92984cf-b617-466e-a672-161c0087a10d.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/4c7%2Fimage-g7620-1592-o78a-edit-d92984cf-b617-466e-a672-161c0087a10d.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/afa83de23623b838",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             },
@@ -6740,8 +6740,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/bd6%2Fimage-g5833-b55-1598-o77a-b07a1ed1-ad44-41f7-ac01-4a860891dcd0.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/bd6%2Fimage-g5833-b55-1598-o77a-b07a1ed1-ad44-41f7-ac01-4a860891dcd0.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/051a700f6ecf7f14",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             },
@@ -6959,8 +6959,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/ffe%2Fimage-g5834-r8-1696-f47-8722a9f9-5bcd-43d0-b21a-9c93d729a03d.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/ffe%2Fimage-g5834-r8-1696-f47-8722a9f9-5bcd-43d0-b21a-9c93d729a03d.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/80aaf75da8d39be9",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             },
@@ -7384,8 +7384,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/897%2Fimage-g6872-s5-1645-m47a-70118b48-6763-4d66-9121-79931ba96fea.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/897%2Fimage-g6872-s5-1645-m47a-70118b48-6763-4d66-9121-79931ba96fea.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/f8c2c5b703fa6572",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             },
@@ -7549,8 +7549,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/a29%2Fimage-g5834-s9-1734-s4-9f42c3ed-3f9e-47df-957e-c6531d881f99.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/a29%2Fimage-g5834-s9-1734-s4-9f42c3ed-3f9e-47df-957e-c6531d881f99.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/a1143e1fbf308a9b",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             },
@@ -7603,8 +7603,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/c43%2Fimage-g6930-1631-b63-a-85188d83-52b9-4fd9-a288-ca3f00aaefac.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/c43%2Fimage-g6930-1631-b63-a-85188d83-52b9-4fd9-a288-ca3f00aaefac.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/edbc32de47ac2575",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             },
@@ -8324,8 +8324,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/57a%2Fimage-g6299-n6-1738-h6-511f3731-68c9-4b5a-8259-f83f89649f4e.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/57a%2Fimage-g6299-n6-1738-h6-511f3731-68c9-4b5a-8259-f83f89649f4e.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/02e3ca549edbd431",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             }
@@ -8405,8 +8405,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/d64%2Fimage-g7430-1575-o78-a-f4abd26b-5541-4447-bdc3-34e4511de589.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/d64%2Fimage-g7430-1575-o78-a-f4abd26b-5541-4447-bdc3-34e4511de589.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/4437562c8af20297",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             },
@@ -8705,8 +8705,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/955%2Fimage-g5830-1544-m86a-eabff1ad-8e23-44c2-92d8-989177db736d.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/955%2Fimage-g5830-1544-m86a-eabff1ad-8e23-44c2-92d8-989177db736d.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/b2d709802cf335dd",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             },
@@ -8796,8 +8796,8 @@
               "label": "Recto",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/422%2Fimage-g5754-y9-1618-b7a-edit-3cd32ffa-f45f-44b9-af98-177859676337.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/422%2Fimage-g5754-y9-1618-b7a-edit-3cd32ffa-f45f-44b9-af98-177859676337.jp2",
-              "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/cada2d46f190ee68",
+              "georeferenced": false,
+              "annotationId": null,
               "hasMap": null,
               "notes": ""
             },
@@ -9243,7 +9243,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/435%2Fimage-service-maps-0038-0001-b849d767-5db9-4038-a3f0-810e5a9690fc.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/435%2Fimage-service-maps-0038-0001-b849d767-5db9-4038-a3f0-810e5a9690fc.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/4bdd7c48b6016077",
+              "annotationId": "https://annotations.allmaps.org/maps/22f4380fc1a7199e",
               "hasMap": null,
               "notes": ""
             }
@@ -9610,7 +9610,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/167%2Fimage-service-maps-0011-0001-ba70f56d-c69c-4d80-bedb-09bf810b9336.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/167%2Fimage-service-maps-0011-0001-ba70f56d-c69c-4d80-bedb-09bf810b9336.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/bc5db17bca88df0d",
+              "annotationId": "https://annotations.allmaps.org/maps/1d6341e8cfca48ea",
               "hasMap": true,
               "notes": ""
             }
@@ -10377,7 +10377,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/d3d%2Fimage-service-maps-0076-0001-6b8b9c09-0e53-4aca-9106-5b066f23dc06.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/d3d%2Fimage-service-maps-0076-0001-6b8b9c09-0e53-4aca-9106-5b066f23dc06.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/e776d6759039dc2d",
+              "annotationId": "https://annotations.allmaps.org/maps/5b0e13d4b38a1a5e",
               "hasMap": null,
               "notes": ""
             },
@@ -10397,7 +10397,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/c40%2Fimage-service-maps-0078-0001-90e5f894-96d1-4971-a09f-5b6de4f69a46.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/c40%2Fimage-service-maps-0078-0001-90e5f894-96d1-4971-a09f-5b6de4f69a46.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/d119fa06589ebcff",
+              "annotationId": "https://annotations.allmaps.org/maps/7a30fbf7bcf077cb",
               "hasMap": null,
               "notes": ""
             },
@@ -10777,7 +10777,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/b20%2Fimage-service-maps-0014-0001-c541e075-3d5c-4ee9-a4d4-85e1beeb90f2.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/b20%2Fimage-service-maps-0014-0001-c541e075-3d5c-4ee9-a4d4-85e1beeb90f2.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/827197020a18c4bb",
+              "annotationId": "https://annotations.allmaps.org/maps/5268a0531474af13",
               "hasMap": true,
               "notes": ""
             }
@@ -10838,7 +10838,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/c4d%2Fimage-service-maps-0133-0001-b1f32299-ff33-4e46-9cfc-0fadd21d8e22.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/c4d%2Fimage-service-maps-0133-0001-b1f32299-ff33-4e46-9cfc-0fadd21d8e22.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/bcc244d338432c29",
+              "annotationId": "https://annotations.allmaps.org/maps/1d4ccf7614c0e23f",
               "hasMap": null,
               "notes": ""
             }
@@ -12205,7 +12205,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/bde%2Fimage-5680176-2c7336f1-d530-47c1-95a4-848ad0c76f9e.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/bde%2Fimage-5680176-2c7336f1-d530-47c1-95a4-848ad0c76f9e.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/c10380fa68d3cc4b",
+              "annotationId": "https://annotations.allmaps.org/maps/9edbe90f3c553b18",
               "hasMap": true,
               "notes": ""
             }
@@ -12381,7 +12381,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/014%2Fimage-6275054-6a1d3ff3-5888-4da3-88a7-65e805900d6c.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/014%2Fimage-6275054-6a1d3ff3-5888-4da3-88a7-65e805900d6c.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/c0e90c852bc34a8d",
+              "annotationId": "https://annotations.allmaps.org/maps/67027b2af45dbea3",
               "hasMap": true,
               "notes": ""
             }
@@ -61252,7 +61252,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/5c1%2Fimage-utf-8-map-cuba-school-1898-57ba6883-7734-472a-8d51-38b50fd86abb.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/5c1%2Fimage-utf-8-map-cuba-school-1898-57ba6883-7734-472a-8d51-38b50fd86abb.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/427b0590ab4fe749",
+              "annotationId": "https://annotations.allmaps.org/maps/270a2b7d4e627cfb",
               "hasMap": null,
               "notes": ""
             }
@@ -61296,7 +61296,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/1ff%2Fimage-utf-8-map-cuba-cia-1977-1bb2c8cb-9c75-493a-a6f2-a84ac771d93e.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/1ff%2Fimage-utf-8-map-cuba-cia-1977-1bb2c8cb-9c75-493a-a6f2-a84ac771d93e.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/9c5c9e1abd0b8e68",
+              "annotationId": "https://annotations.allmaps.org/maps/14e193501f74dd68",
               "hasMap": null,
               "notes": ""
             }
@@ -61313,7 +61313,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/f52%2Fimage-utf-8-map-cuba-rand-1905-5d35d759-ebc9-4f0f-a281-d0ac1468f336.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/f52%2Fimage-utf-8-map-cuba-rand-1905-5d35d759-ebc9-4f0f-a281-d0ac1468f336.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/e47600fd77709b25",
+              "annotationId": "https://annotations.allmaps.org/maps/711da896bb400965",
               "hasMap": null,
               "notes": ""
             }
@@ -61347,7 +61347,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/520%2Fimage-utf-8-map-cuba-rand-1898-52a8de0f-f05d-44c1-b5f3-8713ccac251f.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/520%2Fimage-utf-8-map-cuba-rand-1898-52a8de0f-f05d-44c1-b5f3-8713ccac251f.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/a4fac2036d534344",
+              "annotationId": "https://annotations.allmaps.org/maps/045fcb2c11135823",
               "hasMap": null,
               "notes": ""
             }
@@ -61442,7 +61442,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/fb4%2Fimage-utf-8-map-cuba-cia-1969-317b4220-700a-4966-a584-43f2f9af9e49.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/fb4%2Fimage-utf-8-map-cuba-cia-1969-317b4220-700a-4966-a584-43f2f9af9e49.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/89136353b98fb223",
+              "annotationId": "https://annotations.allmaps.org/maps/06a62c338e418c2d",
               "hasMap": null,
               "notes": ""
             }
@@ -62493,7 +62493,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/e1a%2Fimage-utf-8-map-cuba-official-war-map-1898-west-indies-be0b0ae4-bdc4-4aec-93da-7e96b5d687f1.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/e1a%2Fimage-utf-8-map-cuba-official-war-map-1898-west-indies-be0b0ae4-bdc4-4aec-93da-7e96b5d687f1.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/b4cb6504e76f95e6",
+              "annotationId": "https://annotations.allmaps.org/maps/29b5a88a686d11c7",
               "hasMap": null,
               "notes": ""
             }
@@ -64596,7 +64596,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/240%2Fimage-5386735-a-f3a80cda-f934-44c5-8ea6-76c793ed5d19.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/240%2Fimage-5386735-a-f3a80cda-f934-44c5-8ea6-76c793ed5d19.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/facfb873abb3185e",
+              "annotationId": "https://annotations.allmaps.org/maps/10c45c675a3d5107",
               "hasMap": null,
               "notes": ""
             },
