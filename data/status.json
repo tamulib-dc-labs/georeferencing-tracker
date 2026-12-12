@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T22:18:39.453Z",
+  "generatedAt": "2026-12-12T00:22:52.433Z",
   "collections": [
     {
       "id": "woellhof-maps",
@@ -12381,7 +12381,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/014%2Fimage-6275054-6a1d3ff3-5888-4da3-88a7-65e805900d6c.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/014%2Fimage-6275054-6a1d3ff3-5888-4da3-88a7-65e805900d6c.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/67027b2af45dbea3",
+              "annotationId": "https://annotations.allmaps.org/maps/c0e90c852bc34a8d",
               "hasMap": true,
               "notes": ""
             }
@@ -61252,7 +61252,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/5c1%2Fimage-utf-8-map-cuba-school-1898-57ba6883-7734-472a-8d51-38b50fd86abb.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/5c1%2Fimage-utf-8-map-cuba-school-1898-57ba6883-7734-472a-8d51-38b50fd86abb.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/270a2b7d4e627cfb",
+              "annotationId": "https://annotations.allmaps.org/maps/427b0590ab4fe749",
               "hasMap": null,
               "notes": ""
             }
@@ -61347,7 +61347,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/520%2Fimage-utf-8-map-cuba-rand-1898-52a8de0f-f05d-44c1-b5f3-8713ccac251f.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/520%2Fimage-utf-8-map-cuba-rand-1898-52a8de0f-f05d-44c1-b5f3-8713ccac251f.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/045fcb2c11135823",
+              "annotationId": "https://annotations.allmaps.org/maps/0595ba253ddd0fe0",
               "hasMap": null,
               "notes": ""
             }
@@ -61442,7 +61442,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/fb4%2Fimage-utf-8-map-cuba-cia-1969-317b4220-700a-4966-a584-43f2f9af9e49.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/fb4%2Fimage-utf-8-map-cuba-cia-1969-317b4220-700a-4966-a584-43f2f9af9e49.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/06a62c338e418c2d",
+              "annotationId": "https://annotations.allmaps.org/maps/1333d6ab3d9e085a",
               "hasMap": null,
               "notes": ""
             }
@@ -61564,7 +61564,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/840%2Fimage-utf-8-kriegsschauplatzkarte-20cuba-d15a5e1e-10c2-4459-81a3-58289af40ab9.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/840%2Fimage-utf-8-kriegsschauplatzkarte-20cuba-d15a5e1e-10c2-4459-81a3-58289af40ab9.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/0099a0f57d1bcb34",
+              "annotationId": "https://annotations.allmaps.org/maps/5102bde456b77c0f",
               "hasMap": null,
               "notes": ""
             },
@@ -65833,7 +65833,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/7c9%2Fimage-5376556-a-6027d110-faf5-4eaf-96a0-9ccc3855c675.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/7c9%2Fimage-5376556-a-6027d110-faf5-4eaf-96a0-9ccc3855c675.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/77d618b0e3590e89",
+              "annotationId": "https://annotations.allmaps.org/maps/fcc3647e3a02c4b2",
               "hasMap": true,
               "notes": ""
             },
