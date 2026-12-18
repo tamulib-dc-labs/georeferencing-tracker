@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:46:35.094Z",
+  "generatedAt": "2026-12-18T13:54:30.866Z",
   "collections": [
     {
       "id": "woellhof-maps",
@@ -9243,7 +9243,7 @@
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/435%2Fimage-service-maps-0038-0001-b849d767-5db9-4038-a3f0-810e5a9690fc.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/435%2Fimage-service-maps-0038-0001-b849d767-5db9-4038-a3f0-810e5a9690fc.jp2",
               "georeferenced": true,
-              "annotationId": "https://annotations.allmaps.org/maps/4bdd7c48b6016077",
+              "annotationId": "https://annotations.allmaps.org/maps/22f4380fc1a7199e",
               "hasMap": null,
               "notes": ""
             }
@@ -15495,6 +15495,2219 @@
               "label": "Back Cover of Austin folio, Texas",
               "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/3ff%2Fimage-076backcover-a370e885-9e28-4e55-a345-b8d95519876a.jp2/full/240,/0/default.jpg",
               "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/3ff%2Fimage-076backcover-a370e885-9e28-4e55-a345-b8d95519876a.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            }
+          ],
+          "incomplete": false
+        },
+        {
+          "id": "https://digitalcollections.library.tamu.edu/do/842a3603-d7e0-43cd-8d17-8509ae5e5aa4/metadata/iiifmanifest/default.jsonld",
+          "label": "Bald mountain-Dayton folio, Wyoming",
+          "canvases": [
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/80510e77-c346-4369-a745-5fda223f52c1/iiif/canvas/p1",
+              "label": "Front Cover of Bald mountain-Dayton folio, Wyoming",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/797%2Fimage-141frontcover-e309cd67-646c-4a8d-97ff-5a36dc29a8f2.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/797%2Fimage-141frontcover-e309cd67-646c-4a8d-97ff-5a36dc29a8f2.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/a57ee9ce-8be3-446a-a611-9acda152ec75/iiif/canvas/p2",
+              "label": "Inside Front of Bald mountain-Dayton folio, Wyoming",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/d1a%2Fimage-141insidefront-e7a5bd08-1c69-4338-8c12-6ffcc004c6a0.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/d1a%2Fimage-141insidefront-e7a5bd08-1c69-4338-8c12-6ffcc004c6a0.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/462cf035-da66-4ed3-9c0a-f99b96e68932/iiif/canvas/p3",
+              "label": "Page 1 of Bald mountain-Dayton folio, Wyoming",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/3bc%2Fimage-141pg01-90646f25-0a03-459a-ab5b-8d1adaee8db8.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/3bc%2Fimage-141pg01-90646f25-0a03-459a-ab5b-8d1adaee8db8.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/b8da2ed5-2ee5-48b8-85e4-c2b48c0faeb1/iiif/canvas/p4",
+              "label": "Page 2 of Bald mountain-Dayton folio, Wyoming",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/dc2%2Fimage-141pg02-97131d79-64bd-4aea-9575-2a6db99b9afe.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/dc2%2Fimage-141pg02-97131d79-64bd-4aea-9575-2a6db99b9afe.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/589d79c8-2a89-4275-8c13-338d216ecab8/iiif/canvas/p5",
+              "label": "Page 3 of Bald mountain-Dayton folio, Wyoming",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/fc8%2Fimage-141pg03-8719fbf7-3aa4-49ca-8346-0652876ba549.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/fc8%2Fimage-141pg03-8719fbf7-3aa4-49ca-8346-0652876ba549.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/d987725c-bc7c-4461-984a-e63cdc9363e0/iiif/canvas/p6",
+              "label": "Page 4 of Bald mountain-Dayton folio, Wyoming",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/c05%2Fimage-141pg04-9af4ef96-bc8c-4396-8d24-7dbdeaa04ba0.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/c05%2Fimage-141pg04-9af4ef96-bc8c-4396-8d24-7dbdeaa04ba0.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/00fbace5-5011-440a-b770-dc75ef93ff89/iiif/canvas/p7",
+              "label": "Page 5 of Bald mountain-Dayton folio, Wyoming",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/5ab%2Fimage-141pg05-813b9d72-9d73-4490-9eb1-f049132b6135.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/5ab%2Fimage-141pg05-813b9d72-9d73-4490-9eb1-f049132b6135.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/86436754-cd56-450d-9035-7107dcad20fe/iiif/canvas/p8",
+              "label": "Page 6 of Bald mountain-Dayton folio, Wyoming",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/3d0%2Fimage-141pg06-9447c126-877d-40c8-b0a2-56bc53f26b38.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/3d0%2Fimage-141pg06-9447c126-877d-40c8-b0a2-56bc53f26b38.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/4b90f007-74f3-4b90-a4b9-04318c64b5a6/iiif/canvas/p9",
+              "label": "Page 7 of Bald mountain-Dayton folio, Wyoming",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/e21%2Fimage-141pg07-02ef6dad-f59b-4dac-a16b-437e1407b489.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/e21%2Fimage-141pg07-02ef6dad-f59b-4dac-a16b-437e1407b489.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/9b447dc7-440e-450b-97e0-3a78e501e4f2/iiif/canvas/p10",
+              "label": "Page 8 of Bald mountain-Dayton folio, Wyoming",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/ccb%2Fimage-141pg08-24a9d8e3-c38d-490f-ba7e-df4090e51ea9.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/ccb%2Fimage-141pg08-24a9d8e3-c38d-490f-ba7e-df4090e51ea9.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/b5877fa2-de46-4478-b5e5-4b638ea199cb/iiif/canvas/p11",
+              "label": "Page 9 of Bald mountain-Dayton folio, Wyoming",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/711%2Fimage-141pg09-05752ea5-8025-4278-9d6b-384197295a5c.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/711%2Fimage-141pg09-05752ea5-8025-4278-9d6b-384197295a5c.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/c72a373a-176c-4e8b-80c3-210d83ff3809/iiif/canvas/p12",
+              "label": "Page 10 of Bald mountain-Dayton folio, Wyoming",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/d26%2Fimage-141pg10-6557070b-53c0-4080-9af3-809d332695f4.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/d26%2Fimage-141pg10-6557070b-53c0-4080-9af3-809d332695f4.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/a071ef4a-11d0-4b45-8773-14d714d4443c/iiif/canvas/p13",
+              "label": "Page 11 of Bald mountain-Dayton folio, Wyoming",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/e16%2Fimage-141pg11-13e41ea1-e1a5-4c34-a5b5-56d89bef4454.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/e16%2Fimage-141pg11-13e41ea1-e1a5-4c34-a5b5-56d89bef4454.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/4c56d045-6dc0-415a-81c8-b798b0bee719/iiif/canvas/p14",
+              "label": "Page 12 of Bald mountain-Dayton folio, Wyoming",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/8fc%2Fimage-141pg12-9be623af-1155-4267-a912-241be3f4afa4.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/8fc%2Fimage-141pg12-9be623af-1155-4267-a912-241be3f4afa4.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/38ab1520-fb39-4a45-9370-d6bea6a3c4da/iiif/canvas/p15",
+              "label": "Page 13 of Bald mountain-Dayton folio, Wyoming",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/a23%2Fimage-141pg13-114a377d-0112-4490-bd94-c68fdfe08452.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/a23%2Fimage-141pg13-114a377d-0112-4490-bd94-c68fdfe08452.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/3eb9faa4-1539-440d-b591-774ee6fea356/iiif/canvas/p16",
+              "label": "Page 14 of Bald mountain-Dayton folio, Wyoming",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/e46%2Fimage-141pg14-7280d060-0eb7-43c2-a426-ce05c7ab64d0.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/e46%2Fimage-141pg14-7280d060-0eb7-43c2-a426-ce05c7ab64d0.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/b89b4a1a-99e6-4ff9-8eaf-4f44c3d83bb4/iiif/canvas/p17",
+              "label": "Page 15 of Bald mountain-Dayton folio, Wyoming",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/745%2Fimage-141pg15-6c6a8136-f236-4465-adc3-ae79d438d4e6.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/745%2Fimage-141pg15-6c6a8136-f236-4465-adc3-ae79d438d4e6.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/4c74388f-7d15-4c45-90ec-516dc14b22b5/iiif/canvas/p18",
+              "label": "Page 16 of Bald mountain-Dayton folio, Wyoming",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/87c%2Fimage-141pg16-6a1f23a0-a2a6-4eb4-a354-76b7fc4db961.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/87c%2Fimage-141pg16-6a1f23a0-a2a6-4eb4-a354-76b7fc4db961.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/dde45004-80c0-484c-85b7-2ea1b1181c54/iiif/canvas/p19",
+              "label": "Page 17 of Bald mountain-Dayton folio, Wyoming",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/d7a%2Fimage-141pg17-4719494b-9078-41a4-a372-a1e7062d6b7d.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/d7a%2Fimage-141pg17-4719494b-9078-41a4-a372-a1e7062d6b7d.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/c9bcb9f0-82dc-4582-aecf-57469bbab7fb/iiif/canvas/p20",
+              "label": "Page 18 of Bald mountain-Dayton folio, Wyoming",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/1b3%2Fimage-141pg18-85e1eb2b-841c-4353-b8e9-8ff67cc52fd3.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/1b3%2Fimage-141pg18-85e1eb2b-841c-4353-b8e9-8ff67cc52fd3.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/f4c9dbec-ea84-4b43-a08f-c3a4b1f7f74c/iiif/canvas/p21",
+              "label": "Page 19 of Bald mountain-Dayton folio, Wyoming",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/67f%2Fimage-141pg19-947a2b86-8c40-4ff9-a438-fae80e22e92f.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/67f%2Fimage-141pg19-947a2b86-8c40-4ff9-a438-fae80e22e92f.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/985f9414-fedd-4a81-a6a4-f8dfd305c5a5/iiif/canvas/p22",
+              "label": "Page 20 of Bald mountain-Dayton folio, Wyoming",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/755%2Fimage-141pg20-809f0ffa-2f7f-4d0a-90f6-4c0cfb3d04d1.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/755%2Fimage-141pg20-809f0ffa-2f7f-4d0a-90f6-4c0cfb3d04d1.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/c15c2cc6-057f-4e04-9fd3-e38bdccc43ac/iiif/canvas/p23",
+              "label": "Page 21 of Bald mountain-Dayton folio, Wyoming",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/071%2Fimage-141pg21-c2feba96-92db-47a3-b2c7-edf5a6642502.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/071%2Fimage-141pg21-c2feba96-92db-47a3-b2c7-edf5a6642502.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/9635db01-2e07-4ed3-b60a-70565df1d53a/iiif/canvas/p24",
+              "label": "Page 22 of Bald mountain-Dayton folio, Wyoming",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/126%2Fimage-141pg22-d7be700a-872a-46ea-9124-98dae3ff561a.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/126%2Fimage-141pg22-d7be700a-872a-46ea-9124-98dae3ff561a.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/fafbe87e-4ae9-44d0-a87a-4ff8e8e42203/iiif/canvas/p25",
+              "label": "Page 23 of Bald mountain-Dayton folio, Wyoming",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/302%2Fimage-141pg23-f38949b8-c874-4fbd-80e8-f5339524b178.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/302%2Fimage-141pg23-f38949b8-c874-4fbd-80e8-f5339524b178.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/deae9999-7403-41e7-8817-30c66b3f76da/iiif/canvas/p26",
+              "label": "Page 24 of Bald mountain-Dayton folio, Wyoming",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/29f%2Fimage-141pg24-3642b520-757c-4670-bd43-c5e7e173c805.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/29f%2Fimage-141pg24-3642b520-757c-4670-bd43-c5e7e173c805.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/f04e025b-9004-4109-9b51-df006570e84c/iiif/canvas/p27",
+              "label": "Page 25 of Bald mountain-Dayton folio, Wyoming",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/566%2Fimage-141pg25-2a125f59-3c11-44b0-bdd0-b04c2bcb4d13.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/566%2Fimage-141pg25-2a125f59-3c11-44b0-bdd0-b04c2bcb4d13.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/cddb94f3-22d5-4052-aef2-aee68cdf0aff/iiif/canvas/p28",
+              "label": "Page 26 of Bald mountain-Dayton folio, Wyoming",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/249%2Fimage-141pg26-dc6e9b8d-bf21-4a58-af91-a8b5f0841bf8.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/249%2Fimage-141pg26-dc6e9b8d-bf21-4a58-af91-a8b5f0841bf8.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/3e5282d4-8df8-4e65-bafc-0854c39a8ea6/iiif/canvas/p29",
+              "label": "Back Cover of Bald mountain-Dayton folio, Wyoming",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/435%2Fimage-141backcover-6c912c96-30bd-4197-9f46-9050c5f44161.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/435%2Fimage-141backcover-6c912c96-30bd-4197-9f46-9050c5f44161.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            }
+          ],
+          "incomplete": false
+        },
+        {
+          "id": "https://digitalcollections.library.tamu.edu/do/d752b327-9d35-4e5d-97c3-709cffa9787d/metadata/iiifmanifest/default.jsonld",
+          "label": "Barnesboro-Patton folio, Pennsylvania",
+          "canvases": [
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/dd34dae7-c671-4323-812f-32f257a4e96f/iiif/canvas/p1",
+              "label": "Front Cover of Barnesboro-Patton folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/74e%2Fimage-189frontcover-17463f8f-3b80-4128-b76c-ae72eb0198a2.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/74e%2Fimage-189frontcover-17463f8f-3b80-4128-b76c-ae72eb0198a2.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/c3a39220-c65e-4349-806a-6125ba6a47cc/iiif/canvas/p2",
+              "label": "Inside Front of Barnesboro-Patton folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/6e0%2Fimage-189insidefront-89457c7e-7921-4b3c-9c3b-128a8d6be266.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/6e0%2Fimage-189insidefront-89457c7e-7921-4b3c-9c3b-128a8d6be266.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/ebd26647-817f-432a-b1d1-2eb72c12db06/iiif/canvas/p3",
+              "label": "Page 1 of Barnesboro-Patton folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/279%2Fimage-189page01-c2b5aa8b-f6ea-4f2e-a705-82b75b6dde8a.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/279%2Fimage-189page01-c2b5aa8b-f6ea-4f2e-a705-82b75b6dde8a.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/26fed9d7-9fbd-4ffd-a6df-a6702e433f19/iiif/canvas/p4",
+              "label": "Page 2 of Barnesboro-Patton folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/372%2Fimage-189page02-e51cd178-e70f-4628-9889-a7b10daea2e3.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/372%2Fimage-189page02-e51cd178-e70f-4628-9889-a7b10daea2e3.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/a7b4aaf9-ae0a-4cec-ab0d-a59eb1659e1a/iiif/canvas/p5",
+              "label": "Page 3 of Barnesboro-Patton folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/9e3%2Fimage-189page03-b7b360bd-1a6a-4e13-942f-5e6226bbee25.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/9e3%2Fimage-189page03-b7b360bd-1a6a-4e13-942f-5e6226bbee25.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/40ed7005-36b2-4461-922e-0ff075f4a68c/iiif/canvas/p6",
+              "label": "Page 4 of Barnesboro-Patton folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/55d%2Fimage-189page04-daf2d548-3336-4cda-8adc-f9281e036885.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/55d%2Fimage-189page04-daf2d548-3336-4cda-8adc-f9281e036885.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/71bb40d1-2abb-4ae9-8294-6f760ad6c606/iiif/canvas/p7",
+              "label": "Page 5 of Barnesboro-Patton folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/737%2Fimage-189page05-d21e4bf2-0a6d-4c8c-9de1-6e88b0082a6b.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/737%2Fimage-189page05-d21e4bf2-0a6d-4c8c-9de1-6e88b0082a6b.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/f6cf29fb-3dc9-4030-85e9-84eb74f5e4f2/iiif/canvas/p8",
+              "label": "Page 6 of Barnesboro-Patton folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/003%2Fimage-189page06-2999ae76-7517-426d-8555-1178e94da225.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/003%2Fimage-189page06-2999ae76-7517-426d-8555-1178e94da225.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/b1ec8b75-b601-45ba-99b1-3602542b688d/iiif/canvas/p9",
+              "label": "Page 7 of Barnesboro-Patton folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/c68%2Fimage-189page07-793de6e4-5ba7-4659-9c44-62761384d558.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/c68%2Fimage-189page07-793de6e4-5ba7-4659-9c44-62761384d558.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/40e37262-c034-4c21-af00-6ac915789eb7/iiif/canvas/p10",
+              "label": "Page 8 of Barnesboro-Patton folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/2e6%2Fimage-189page08-81a9267c-7096-4234-aab2-8128de4c396e.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/2e6%2Fimage-189page08-81a9267c-7096-4234-aab2-8128de4c396e.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/29390536-ee39-4de7-8650-0f8b78ae3a24/iiif/canvas/p11",
+              "label": "Page 9 of Barnesboro-Patton folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/afb%2Fimage-189page09-d755f40c-b712-431b-a2cf-37b2945df4d0.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/afb%2Fimage-189page09-d755f40c-b712-431b-a2cf-37b2945df4d0.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/79c75026-0e44-4788-9be9-7bf2c01e3f1d/iiif/canvas/p12",
+              "label": "Page 10 of Barnesboro-Patton folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/a96%2Fimage-189page10-01b61c1f-3ff8-4dcd-8068-6189bce6e95b.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/a96%2Fimage-189page10-01b61c1f-3ff8-4dcd-8068-6189bce6e95b.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/4386df55-0eba-4fb9-ae83-1c66a0e8ad03/iiif/canvas/p13",
+              "label": "Page 11 of Barnesboro-Patton folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/c66%2Fimage-189page11-594905e5-3f05-41c3-a02e-2a1e3c20da5b.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/c66%2Fimage-189page11-594905e5-3f05-41c3-a02e-2a1e3c20da5b.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/86428134-c960-4d0d-b829-a44bff0e8afd/iiif/canvas/p14",
+              "label": "Page 12 of Barnesboro-Patton folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/95f%2Fimage-189page12-6147d47d-a06b-4c26-acc0-f9add65ed983.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/95f%2Fimage-189page12-6147d47d-a06b-4c26-acc0-f9add65ed983.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/2b0e13ed-084b-4c5d-b972-002c75a33600/iiif/canvas/p15",
+              "label": "Page 13 of Barnesboro-Patton folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/e90%2Fimage-189page13-48b86000-3739-47f7-89ad-649b5417e2a4.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/e90%2Fimage-189page13-48b86000-3739-47f7-89ad-649b5417e2a4.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/748eefff-a762-40ba-9725-d6d63b6c60aa/iiif/canvas/p16",
+              "label": "Page 14 of Barnesboro-Patton folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/a5b%2Fimage-189page14-fa870e70-c72a-4905-a6de-80ece7f4716e.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/a5b%2Fimage-189page14-fa870e70-c72a-4905-a6de-80ece7f4716e.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/387d68a7-2142-4830-9432-3cd6b02bf91b/iiif/canvas/p17",
+              "label": "Page 15 of Barnesboro-Patton folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/82d%2Fimage-189page15-bfa6849c-3079-4a5c-9772-7ba6914de19a.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/82d%2Fimage-189page15-bfa6849c-3079-4a5c-9772-7ba6914de19a.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/0e29d94e-90fe-4519-b97e-33e062eed2fd/iiif/canvas/p18",
+              "label": "Page 16 of Barnesboro-Patton folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/64c%2Fimage-189page16-c8a30124-e0c9-4764-96de-7f17f5932ce9.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/64c%2Fimage-189page16-c8a30124-e0c9-4764-96de-7f17f5932ce9.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/f6bbaa93-13b8-432a-a65f-e364104d7860/iiif/canvas/p19",
+              "label": "Page 17 of Barnesboro-Patton folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/b86%2Fimage-189page17-c93beebb-e2aa-4e2b-92f7-26629b244bea.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/b86%2Fimage-189page17-c93beebb-e2aa-4e2b-92f7-26629b244bea.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/eba6affb-3062-4e58-b997-3f7e29f22031/iiif/canvas/p20",
+              "label": "Page 18 of Barnesboro-Patton folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/26d%2Fimage-189page18-7512e900-d782-499f-9be9-64da8c737343.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/26d%2Fimage-189page18-7512e900-d782-499f-9be9-64da8c737343.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/56c16235-88ee-432a-b513-5809b0a8b3f1/iiif/canvas/p21",
+              "label": "Page 19 of Barnesboro-Patton folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/00b%2Fimage-189page19-22bfa95a-f9f3-46e5-9670-02056e3a56de.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/00b%2Fimage-189page19-22bfa95a-f9f3-46e5-9670-02056e3a56de.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/e03f7aeb-f829-4c45-a887-26c832798a46/iiif/canvas/p22",
+              "label": "Page 20 of Barnesboro-Patton folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/739%2Fimage-189page20-3c93d980-664f-405c-972f-cbb83667d5b9.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/739%2Fimage-189page20-3c93d980-664f-405c-972f-cbb83667d5b9.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/400ff55e-c305-4a73-9ec1-360c731ab2b3/iiif/canvas/p23",
+              "label": "Back Cover of Barnesboro-Patton folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/54f%2Fimage-189backcover-a2aa373a-9d22-44c2-9c78-491534852217.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/54f%2Fimage-189backcover-a2aa373a-9d22-44c2-9c78-491534852217.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            }
+          ],
+          "incomplete": false
+        },
+        {
+          "id": "https://digitalcollections.library.tamu.edu/do/0094bec9-0528-48ac-aeb4-c1a98eb66159/metadata/iiifmanifest/default.jsonld",
+          "label": "Beaver folio, Pennsylvania",
+          "canvases": [
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/10e6693f-d126-47ca-964d-365560e548d0/iiif/canvas/p1",
+              "label": "Front Cover of Beaver folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/a31%2Fimage-134frontcover-ad864dae-64ca-4af2-b69f-d68699284573.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/a31%2Fimage-134frontcover-ad864dae-64ca-4af2-b69f-d68699284573.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/991b6522-5057-4da7-a6e5-ad1e3427b5ab/iiif/canvas/p2",
+              "label": "Inside Front of Beaver folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/a38%2Fimage-134insidefront-eb092d70-ad05-4af3-b5f2-06e7cbc46e91.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/a38%2Fimage-134insidefront-eb092d70-ad05-4af3-b5f2-06e7cbc46e91.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/72561af6-f838-4adc-932d-2a6426d5aefc/iiif/canvas/p3",
+              "label": "Page 1 of Beaver folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/fed%2Fimage-134pg01-5a61a9ff-87db-4f46-a1d9-445a7f39f090.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/fed%2Fimage-134pg01-5a61a9ff-87db-4f46-a1d9-445a7f39f090.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/b332561c-7552-44e7-bcfb-457f57cfc0e6/iiif/canvas/p4",
+              "label": "Page 2 of Beaver folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/37a%2Fimage-134pg02-81d7a239-78a8-43c2-ad75-7b5f2a973908.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/37a%2Fimage-134pg02-81d7a239-78a8-43c2-ad75-7b5f2a973908.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/ac2c9d84-1199-4f25-aba7-b744cec9b1a2/iiif/canvas/p5",
+              "label": "Page 3 of Beaver folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/327%2Fimage-134pg03-ad4d67bd-4f1c-4a86-a781-de41d4a2bf9a.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/327%2Fimage-134pg03-ad4d67bd-4f1c-4a86-a781-de41d4a2bf9a.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/ef5fafcb-c327-486a-9bc8-8ea8098f854f/iiif/canvas/p6",
+              "label": "Page 4 of Beaver folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/f15%2Fimage-134pg04-4e4c3af5-35ab-4817-b7c1-1a6cc4b1dfc7.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/f15%2Fimage-134pg04-4e4c3af5-35ab-4817-b7c1-1a6cc4b1dfc7.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/618522e4-484a-4b52-a203-c461196a001e/iiif/canvas/p7",
+              "label": "Page 5 of Beaver folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/01e%2Fimage-134pg05-04902296-bb37-4611-a1d2-c8b88603fedb.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/01e%2Fimage-134pg05-04902296-bb37-4611-a1d2-c8b88603fedb.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/d76bc170-20ad-486e-ad75-dd941d375be9/iiif/canvas/p8",
+              "label": "Page 6 of Beaver folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/d9a%2Fimage-134pg06-e4da74b6-e2aa-40c4-93d8-edcc148a458b.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/d9a%2Fimage-134pg06-e4da74b6-e2aa-40c4-93d8-edcc148a458b.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/40c5049e-789d-4ddd-8697-eff9e7d113b8/iiif/canvas/p9",
+              "label": "Page 7 of Beaver folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/ce1%2Fimage-134pg07-de81d99b-5808-43bc-8be2-eec313f11e83.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/ce1%2Fimage-134pg07-de81d99b-5808-43bc-8be2-eec313f11e83.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/97c154fc-be8d-4b76-b741-4990f93edd2b/iiif/canvas/p10",
+              "label": "Page 8 of Beaver folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/ba9%2Fimage-134pg08-af7027bb-347e-4abb-8118-3f63aad29d5c.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/ba9%2Fimage-134pg08-af7027bb-347e-4abb-8118-3f63aad29d5c.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/f15b0f68-90d6-4ae2-9c0a-99d47e71f239/iiif/canvas/p11",
+              "label": "Page 9 of Beaver folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/3e3%2Fimage-134pg09-c1c0ec45-1f71-42d4-8c83-e607fe97042f.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/3e3%2Fimage-134pg09-c1c0ec45-1f71-42d4-8c83-e607fe97042f.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/d478d273-3dbe-4d85-a45c-0af39f1307ff/iiif/canvas/p12",
+              "label": "Page 10 of Beaver folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/cf9%2Fimage-134pg10-6dd5732b-7d70-4469-9cd6-bb4c8ef13fef.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/cf9%2Fimage-134pg10-6dd5732b-7d70-4469-9cd6-bb4c8ef13fef.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/e5f8d107-1f86-4bc5-a30c-8d0e2c2ce737/iiif/canvas/p13",
+              "label": "Page 11 of Beaver folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/b76%2Fimage-134pg11-b753a4f6-cb50-46e2-8c6e-ed7f79045754.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/b76%2Fimage-134pg11-b753a4f6-cb50-46e2-8c6e-ed7f79045754.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/1717843f-ff4d-4058-8ba7-7e505f9afc37/iiif/canvas/p14",
+              "label": "Page 12 of Beaver folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/25e%2Fimage-134pg12-3f269233-3084-4198-8d2b-1382558e7247.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/25e%2Fimage-134pg12-3f269233-3084-4198-8d2b-1382558e7247.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/923ab6c0-b8fc-4f20-b0c0-62aa9245d1f8/iiif/canvas/p15",
+              "label": "Page 13 of Beaver folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/bc9%2Fimage-134pg13-e8e8095a-983a-430f-9d85-ae87f95baf84.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/bc9%2Fimage-134pg13-e8e8095a-983a-430f-9d85-ae87f95baf84.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/5afb0d09-bddf-420d-bb7f-e5b4567ebac6/iiif/canvas/p16",
+              "label": "Page 14 of Beaver folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/fba%2Fimage-134pg14-5cc9c3d7-43f8-4796-809b-5979f94236e8.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/fba%2Fimage-134pg14-5cc9c3d7-43f8-4796-809b-5979f94236e8.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/96981635-fd64-4eb0-ba7e-634a95bfa3e8/iiif/canvas/p17",
+              "label": "Page 15 of Beaver folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/507%2Fimage-134pg15-19021653-f985-4df3-a8c9-c28ff05b16a0.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/507%2Fimage-134pg15-19021653-f985-4df3-a8c9-c28ff05b16a0.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/764a5ad9-08c7-4950-bc6e-9573f8fef4e1/iiif/canvas/p18",
+              "label": "Page 16 of Beaver folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/de9%2Fimage-134pg16-0b5de6c2-7e55-4095-9f50-12aaaf57ad1a.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/de9%2Fimage-134pg16-0b5de6c2-7e55-4095-9f50-12aaaf57ad1a.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/59ed0802-e682-4949-8231-6e75058c8e12/iiif/canvas/p19",
+              "label": "Page 17 of Beaver folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/1c6%2Fimage-134pg17-a8cd2c25-16a5-4a4d-9adc-6f5f0e4f546b.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/1c6%2Fimage-134pg17-a8cd2c25-16a5-4a4d-9adc-6f5f0e4f546b.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/2a13b408-fd30-4658-a7a3-4117a0716852/iiif/canvas/p20",
+              "label": "Page 18 of Beaver folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/35a%2Fimage-134pg18-1fc4d9a3-3abf-47fe-89ad-77fb213a4333.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/35a%2Fimage-134pg18-1fc4d9a3-3abf-47fe-89ad-77fb213a4333.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/1bb2a330-6082-4b10-a118-b59577d4280f/iiif/canvas/p21",
+              "label": "Page 19 of Beaver folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/d59%2Fimage-134pg19-d0210e66-ffbd-40bf-b644-09849cc05628.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/d59%2Fimage-134pg19-d0210e66-ffbd-40bf-b644-09849cc05628.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/6c7e1c8b-e8e5-4f69-a4e0-b766474da6b7/iiif/canvas/p22",
+              "label": "Page 20 of Beaver folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/cf1%2Fimage-134pg20-33391bdb-3349-4664-9b64-2a9c99665d69.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/cf1%2Fimage-134pg20-33391bdb-3349-4664-9b64-2a9c99665d69.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/ecbae679-1d77-47f2-b04d-a6e118f02e80/iiif/canvas/p23",
+              "label": "Page 21 of Beaver folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/4cd%2Fimage-134pg21-800f4912-425a-4628-9dab-8047bfb9e435.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/4cd%2Fimage-134pg21-800f4912-425a-4628-9dab-8047bfb9e435.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/22793239-9148-42ee-8d03-6180357d7587/iiif/canvas/p24",
+              "label": "Back Cover of Beaver folio, Pennsylvania",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/9fa%2Fimage-134backcover-56da1fa6-5f33-4c4a-8e74-754963de65a2.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/9fa%2Fimage-134backcover-56da1fa6-5f33-4c4a-8e74-754963de65a2.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            }
+          ],
+          "incomplete": false
+        },
+        {
+          "id": "https://digitalcollections.library.tamu.edu/do/4a9cabc4-c828-4333-9dd8-4d087bcc11d1/metadata/iiifmanifest/default.jsonld",
+          "label": "Belle Fourche folio, South Dakota",
+          "canvases": [
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/20d33435-6ae0-4645-94ab-b0881d2a0ddc/iiif/canvas/p1",
+              "label": "Front Cover of Belle Fourche folio, South Dakota",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/85b%2Fimage-164frontcover-8f066357-2ef5-46ec-8773-019124a63f72.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/85b%2Fimage-164frontcover-8f066357-2ef5-46ec-8773-019124a63f72.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/92f3af45-6947-4c2e-85cf-2e4f965fbbb9/iiif/canvas/p2",
+              "label": "Inside Front of Belle Fourche folio, South Dakota",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/4dc%2Fimage-164insidefront-e5815a88-9835-42b4-84da-9f8ec1b1d773.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/4dc%2Fimage-164insidefront-e5815a88-9835-42b4-84da-9f8ec1b1d773.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/bb42b210-2ff7-414b-bedc-81021c3c05cd/iiif/canvas/p3",
+              "label": "Page 1 of Belle Fourche folio, South Dakota",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/ea4%2Fimage-164page01-74dda248-c712-46d0-b9a3-5540c8a574ea.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/ea4%2Fimage-164page01-74dda248-c712-46d0-b9a3-5540c8a574ea.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/316a00d9-3635-4f92-91ee-e012e68d8c01/iiif/canvas/p4",
+              "label": "Page 2 of Belle Fourche folio, South Dakota",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/5f4%2Fimage-164page02-7d18b9d8-1897-4c28-8da7-1ae252a0b5e8.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/5f4%2Fimage-164page02-7d18b9d8-1897-4c28-8da7-1ae252a0b5e8.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/893a9dc5-4f66-4737-83bc-6295ef73cf4d/iiif/canvas/p5",
+              "label": "Page 3 of Belle Fourche folio, South Dakota",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/62f%2Fimage-164page03-df2b662c-c648-4f11-b7eb-37bd4ee1b450.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/62f%2Fimage-164page03-df2b662c-c648-4f11-b7eb-37bd4ee1b450.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/ea2115a0-9868-4aa5-ac1c-ffcfa908807f/iiif/canvas/p6",
+              "label": "Page 4 of Belle Fourche folio, South Dakota",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/831%2Fimage-164page04-3e709a7f-bf53-411d-86ae-fa52f46f54c1.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/831%2Fimage-164page04-3e709a7f-bf53-411d-86ae-fa52f46f54c1.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/549c33de-73b4-4ead-b24a-9812b6d8cb7e/iiif/canvas/p7",
+              "label": "Page 5 of Belle Fourche folio, South Dakota",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/14a%2Fimage-164page05-7910abf5-7223-4931-957e-39dbb1bf9586.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/14a%2Fimage-164page05-7910abf5-7223-4931-957e-39dbb1bf9586.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/06bfa384-f033-4d0b-9311-20761e424f4e/iiif/canvas/p8",
+              "label": "Page 6 of Belle Fourche folio, South Dakota",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/92e%2Fimage-164page06-735af9ce-b18e-4eac-a343-44ef5ca114f0.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/92e%2Fimage-164page06-735af9ce-b18e-4eac-a343-44ef5ca114f0.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/7ea757b4-1ee8-4b8d-85c7-1d114f4c77c2/iiif/canvas/p9",
+              "label": "Page 7 of Belle Fourche folio, South Dakota",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/e8a%2Fimage-164page07-25959ccb-b061-4d9d-b138-2713fd3151be.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/e8a%2Fimage-164page07-25959ccb-b061-4d9d-b138-2713fd3151be.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/34c7c5bd-f895-452a-8324-0bd029e8ff08/iiif/canvas/p10",
+              "label": "Page 8 of Belle Fourche folio, South Dakota",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/72c%2Fimage-164page08-7f5a08ab-f1d0-4918-a14c-5504051c05ec.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/72c%2Fimage-164page08-7f5a08ab-f1d0-4918-a14c-5504051c05ec.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/ef6d6fd6-e9f3-469f-b63c-d283c87bc539/iiif/canvas/p11",
+              "label": "Page 9 of Belle Fourche folio, South Dakota",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/1be%2Fimage-164page09-cb2df080-5ec4-464e-873f-b032f90e6f22.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/1be%2Fimage-164page09-cb2df080-5ec4-464e-873f-b032f90e6f22.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/45dfb741-1b2a-4175-9e30-0c7ed264389f/iiif/canvas/p12",
+              "label": "Page 10 of Belle Fourche folio, South Dakota",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/7a3%2Fimage-164page10-0c92b97d-9966-4071-8b9b-57e1d0523d1c.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/7a3%2Fimage-164page10-0c92b97d-9966-4071-8b9b-57e1d0523d1c.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/9beb687c-ef88-4c8d-816d-a5403a0ed7de/iiif/canvas/p13",
+              "label": "Page 11 of Belle Fourche folio, South Dakota",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/bb1%2Fimage-164page11-28098df0-072a-4cb8-ae83-45f295fe58aa.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/bb1%2Fimage-164page11-28098df0-072a-4cb8-ae83-45f295fe58aa.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/40ab2380-18fa-4fe7-8a3c-a23a3ffcb0d7/iiif/canvas/p14",
+              "label": "Page 12 of Belle Fourche folio, South Dakota",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/50c%2Fimage-164page12-8abdb354-dcfb-4dff-b899-802f4909ec8c.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/50c%2Fimage-164page12-8abdb354-dcfb-4dff-b899-802f4909ec8c.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/0395ed9c-6561-4354-a247-ac3178de19c6/iiif/canvas/p15",
+              "label": "Page 13 of Belle Fourche folio, South Dakota",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/067%2Fimage-164page13-3bdbd8b3-2f86-49d1-ae77-4dd21bf4c8b3.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/067%2Fimage-164page13-3bdbd8b3-2f86-49d1-ae77-4dd21bf4c8b3.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/97c6a278-de94-49e5-b8e9-a783037ccd57/iiif/canvas/p16",
+              "label": "Page 14 of Belle Fourche folio, South Dakota",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/1d5%2Fimage-164page14-af1a2fe7-474c-4795-8000-e0f4b229ed4a.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/1d5%2Fimage-164page14-af1a2fe7-474c-4795-8000-e0f4b229ed4a.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/633cefb4-05f1-499c-aea2-cd0fd14d6e77/iiif/canvas/p17",
+              "label": "Back Cover of Belle Fourche folio, South Dakota",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/469%2Fimage-164backcover-8c8e9010-9741-4987-9360-ca458c3fe9a1.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/469%2Fimage-164backcover-8c8e9010-9741-4987-9360-ca458c3fe9a1.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            }
+          ],
+          "incomplete": false
+        },
+        {
+          "id": "https://digitalcollections.library.tamu.edu/do/a953193d-16bf-4f4e-b739-91be7a858186/metadata/iiifmanifest/default.jsonld",
+          "label": "Belleville-Breese folio, Illinois",
+          "canvases": [
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/9bacf34d-1fa9-40c1-8a95-aaae9d31ade0/iiif/canvas/p1",
+              "label": "Front Cover of Belleville-Breese folio, Illinois",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/089%2Fimage-195frontcover-88838e61-abe2-43f0-bf14-a05b8efd4a95.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/089%2Fimage-195frontcover-88838e61-abe2-43f0-bf14-a05b8efd4a95.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/bed378c0-ea4c-4357-8d00-1710fabd0c6d/iiif/canvas/p2",
+              "label": "Inside Front of Belleville-Breese folio, Illinois",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/b87%2Fimage-195insidefront-a6306974-74b5-4990-9806-3c336fb587b5.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/b87%2Fimage-195insidefront-a6306974-74b5-4990-9806-3c336fb587b5.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/2296a95f-ef6d-450e-bdda-bdee929fff9b/iiif/canvas/p3",
+              "label": "Page 1 of Belleville-Breese folio, Illinois",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/a0c%2Fimage-195page01-7d79d60a-5acf-4948-a0b1-e1bd19772842.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/a0c%2Fimage-195page01-7d79d60a-5acf-4948-a0b1-e1bd19772842.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/d11e33ab-de08-4393-a1eb-dd92978f403f/iiif/canvas/p4",
+              "label": "Page 2 of Belleville-Breese folio, Illinois",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/0a0%2Fimage-195page02-8b331887-2566-49ea-869a-64e1a140b01a.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/0a0%2Fimage-195page02-8b331887-2566-49ea-869a-64e1a140b01a.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/a335d246-2bb2-48b1-9fcb-d9a7389a6773/iiif/canvas/p5",
+              "label": "Page 3 of Belleville-Breese folio, Illinois",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/40d%2Fimage-195page03-0af431bc-2339-46b0-baf2-e4494c7f07d4.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/40d%2Fimage-195page03-0af431bc-2339-46b0-baf2-e4494c7f07d4.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/09178ae3-c247-4e38-a7c2-c5d33b478740/iiif/canvas/p6",
+              "label": "Page 4 of Belleville-Breese folio, Illinois",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/79d%2Fimage-195page04-a8f6eb08-612e-41de-ad15-e45642f0601c.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/79d%2Fimage-195page04-a8f6eb08-612e-41de-ad15-e45642f0601c.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/f8e3a2e8-a3a8-4b54-8cc8-727a6ba7cbbb/iiif/canvas/p7",
+              "label": "Page 5 of Belleville-Breese folio, Illinois",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/920%2Fimage-195page05-1-ab5fb660-8660-40c2-b6db-5aa75faf7052.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/920%2Fimage-195page05-1-ab5fb660-8660-40c2-b6db-5aa75faf7052.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/6ed20a7e-bc75-4685-a3ad-b54743ca3795/iiif/canvas/p8",
+              "label": "Page 6 of Belleville-Breese folio, Illinois",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/e4e%2Fimage-195page06-1-197c0538-20ff-4ea3-8b66-5b18fbbccaf1.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/e4e%2Fimage-195page06-1-197c0538-20ff-4ea3-8b66-5b18fbbccaf1.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/17b13318-7850-49ca-96b7-1da695c01e62/iiif/canvas/p9",
+              "label": "Page 7 of Belleville-Breese folio, Illinois",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/b0a%2Fimage-195page07-1-a60dc80e-d049-4397-b9ec-eab140faa1ef.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/b0a%2Fimage-195page07-1-a60dc80e-d049-4397-b9ec-eab140faa1ef.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/4cafbd25-78f3-481c-a4a0-61a7629073d5/iiif/canvas/p10",
+              "label": "Page 8 of Belleville-Breese folio, Illinois",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/6a2%2Fimage-195page08-1-c1d17255-02e9-4200-95d3-7c032cd5b6af.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/6a2%2Fimage-195page08-1-c1d17255-02e9-4200-95d3-7c032cd5b6af.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/ed887f6f-137f-4f10-9ded-398937fe666e/iiif/canvas/p11",
+              "label": "Page 9 of Belleville-Breese folio, Illinois",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/e61%2Fimage-195page09-1-4f97952a-936c-4f5c-a231-a22342b003fe.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/e61%2Fimage-195page09-1-4f97952a-936c-4f5c-a231-a22342b003fe.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/31006d29-4e79-4320-ac51-2a89787cb44d/iiif/canvas/p12",
+              "label": "Page 10 of Belleville-Breese folio, Illinois",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/8a5%2Fimage-195page10-1-50fb61de-d396-4119-bef3-63b9ae94f711.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/8a5%2Fimage-195page10-1-50fb61de-d396-4119-bef3-63b9ae94f711.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/1798f807-a49c-4754-8df4-63770848c1c1/iiif/canvas/p13",
+              "label": "Page 11 of Belleville-Breese folio, Illinois",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/2a1%2Fimage-195page11-1-87f63203-0042-4818-b632-b93e43383b0a.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/2a1%2Fimage-195page11-1-87f63203-0042-4818-b632-b93e43383b0a.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/a76177bd-cbb8-47a8-a6f3-9aa4fcde4ae7/iiif/canvas/p14",
+              "label": "Page 12 of Belleville-Breese folio, Illinois",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/55e%2Fimage-195page12-1-ec3baa61-e716-4c8e-935e-2cf752e04fef.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/55e%2Fimage-195page12-1-ec3baa61-e716-4c8e-935e-2cf752e04fef.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/aee15314-f10e-4087-9f57-7715b573d1b1/iiif/canvas/p15",
+              "label": "Page 13 of Belleville-Breese folio, Illinois",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/bff%2Fimage-195page13-1-e9dd16fe-0c44-461f-8b26-96127535087b.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/bff%2Fimage-195page13-1-e9dd16fe-0c44-461f-8b26-96127535087b.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/03217309-3296-4434-90d5-da033ec1b77d/iiif/canvas/p16",
+              "label": "Page 14 of Belleville-Breese folio, Illinois",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/20a%2Fimage-195page14-1-910dfe0e-6822-4580-a62e-7297dc5e18f9.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/20a%2Fimage-195page14-1-910dfe0e-6822-4580-a62e-7297dc5e18f9.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/2b25408c-7f26-4879-acc5-aaf500a755d1/iiif/canvas/p17",
+              "label": "Page 15 of Belleville-Breese folio, Illinois",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/f8a%2Fimage-195page15-1-92e3a7e8-83e1-43db-b278-668a290f881c.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/f8a%2Fimage-195page15-1-92e3a7e8-83e1-43db-b278-668a290f881c.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/44ccedeb-d866-4ce7-98cc-9d0fa1f48a64/iiif/canvas/p18",
+              "label": "Page 16 of Belleville-Breese folio, Illinois",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/977%2Fimage-195page16-1-e1eeb9e5-d335-4139-b3d1-e8d56df06844.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/977%2Fimage-195page16-1-e1eeb9e5-d335-4139-b3d1-e8d56df06844.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/be7beeb2-60af-4d57-8781-2af5ccb4641d/iiif/canvas/p19",
+              "label": "Page 17 of Belleville-Breese folio, Illinois",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/b45%2Fimage-195page17-1-ba1e29bc-3398-4b1a-ba72-a728399ed154.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/b45%2Fimage-195page17-1-ba1e29bc-3398-4b1a-ba72-a728399ed154.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/356ecb76-5edd-4e75-bb7b-0808305b1b5e/iiif/canvas/p20",
+              "label": "Page 18 of Belleville-Breese folio, Illinois",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/ad0%2Fimage-195page18-1-da1108c0-ec33-4769-8556-3b8976610110.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/ad0%2Fimage-195page18-1-da1108c0-ec33-4769-8556-3b8976610110.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/a084d026-88d0-4296-bdba-0b4a0158db50/iiif/canvas/p21",
+              "label": "Page 19 of Belleville-Breese folio, Illinois",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/99e%2Fimage-195page19-1-41b0004d-aaee-4ebd-9d57-f67f56b2b3f6.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/99e%2Fimage-195page19-1-41b0004d-aaee-4ebd-9d57-f67f56b2b3f6.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/d1f59361-e3ab-4341-a3ee-1dd60d65127b/iiif/canvas/p22",
+              "label": "Back Cover of Belleville-Breese folio, Illinois",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/29d%2Fimage-195backcover-d7bf116d-8c5a-44d5-a3b2-6f1998aadd1c.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/29d%2Fimage-195backcover-d7bf116d-8c5a-44d5-a3b2-6f1998aadd1c.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            }
+          ],
+          "incomplete": false
+        },
+        {
+          "id": "https://digitalcollections.library.tamu.edu/do/fe957085-0f38-441f-9021-54ecf6fe3370/metadata/iiifmanifest/default.jsonld",
+          "label": "Bessemer-Vandiver folio, Alabama",
+          "canvases": [
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/17b8a282-41b8-4e60-a983-1a094efebdb2/iiif/canvas/p1",
+              "label": "Front Cover of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/035%2Fimage-221frontcover-1029b6e7-df55-47e9-81ad-a0f1c7374600.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/035%2Fimage-221frontcover-1029b6e7-df55-47e9-81ad-a0f1c7374600.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/28bc1156-a5d6-4c49-bcf1-0cbeb6454012/iiif/canvas/p2",
+              "label": "Inside Front of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/8d4%2Fimage-221insidefront-2288161d-7e36-44e8-b5dd-8a4f84ebc8f1.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/8d4%2Fimage-221insidefront-2288161d-7e36-44e8-b5dd-8a4f84ebc8f1.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/f4ff25df-5de2-4377-8083-f2626c561343/iiif/canvas/p3",
+              "label": "Page 1 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/071%2Fimage-221page01-4b34ea13-308c-43d9-931d-e91067e195de.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/071%2Fimage-221page01-4b34ea13-308c-43d9-931d-e91067e195de.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/a187f650-7e02-4df0-a73b-780bc096fbb7/iiif/canvas/p4",
+              "label": "Page 2 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/90f%2Fimage-221page02-c3129fc5-cafc-4e99-aa24-a4f41944338e.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/90f%2Fimage-221page02-c3129fc5-cafc-4e99-aa24-a4f41944338e.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/57c63040-8205-4e9d-81c9-2c6a526550ef/iiif/canvas/p5",
+              "label": "Page 3 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/66c%2Fimage-221page03-73ed2f07-8368-4920-991b-520bf4cddf1c.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/66c%2Fimage-221page03-73ed2f07-8368-4920-991b-520bf4cddf1c.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/24f266e8-c6d8-4a95-8254-2140d9228ea4/iiif/canvas/p6",
+              "label": "Page 4 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/83d%2Fimage-221page04-340e01a0-be23-49b0-b4ef-f4c51e2f4a7b.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/83d%2Fimage-221page04-340e01a0-be23-49b0-b4ef-f4c51e2f4a7b.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/8004e1c2-95ac-4460-8f53-9099824ffe4d/iiif/canvas/p7",
+              "label": "Page 5 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/9fd%2Fimage-221page05-dc83135f-041f-48c4-a247-a9ef0ff94419.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/9fd%2Fimage-221page05-dc83135f-041f-48c4-a247-a9ef0ff94419.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/0fbbc512-7365-446d-a0a3-c15a6aa0c7e7/iiif/canvas/p8",
+              "label": "Page 6 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/436%2Fimage-221page06-85e136da-e3bd-4f4c-9bd9-0a0060444e31.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/436%2Fimage-221page06-85e136da-e3bd-4f4c-9bd9-0a0060444e31.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/e626cd32-ad71-4bb0-aab8-59f86ca1c727/iiif/canvas/p9",
+              "label": "Page 7 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/c3a%2Fimage-221page07-73cc8862-f5f1-4111-8f54-a5b487280f4a.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/c3a%2Fimage-221page07-73cc8862-f5f1-4111-8f54-a5b487280f4a.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/a37f512e-cdb3-46ff-a976-c96dcf786097/iiif/canvas/p10",
+              "label": "Page 8 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/33b%2Fimage-221page08-c1f6918b-b6df-4056-99b4-3984702099c6.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/33b%2Fimage-221page08-c1f6918b-b6df-4056-99b4-3984702099c6.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/b54dd4c6-eb72-40e9-b189-6df060fcc235/iiif/canvas/p11",
+              "label": "Page 9 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/fc5%2Fimage-221page09-3287af61-c5d8-4d22-a0e1-41e32879043b.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/fc5%2Fimage-221page09-3287af61-c5d8-4d22-a0e1-41e32879043b.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/0be5806f-9ac5-4ddb-a963-224e6885bab4/iiif/canvas/p12",
+              "label": "Page 10 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/a5a%2Fimage-221page10-5a07e17e-3f34-486c-b265-d1935b4eef9f.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/a5a%2Fimage-221page10-5a07e17e-3f34-486c-b265-d1935b4eef9f.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/8ffa1fd1-5827-49a6-90e7-0be43452b72b/iiif/canvas/p13",
+              "label": "Page 11 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/08e%2Fimage-221page11-9cda8d75-4850-46f3-8732-6affae84f450.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/08e%2Fimage-221page11-9cda8d75-4850-46f3-8732-6affae84f450.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/24ee308c-744d-4b0b-9fd5-77fdcf55f17d/iiif/canvas/p14",
+              "label": "Page 12 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/4a3%2Fimage-221page12-1478159f-5a2c-442d-bb7f-c25b97a356a3.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/4a3%2Fimage-221page12-1478159f-5a2c-442d-bb7f-c25b97a356a3.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/b5d89924-bd47-495f-b327-8dc697d1b947/iiif/canvas/p15",
+              "label": "Page 13 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/c29%2Fimage-221page13-0400b74c-f63a-4c98-b7a8-fba1f14dea89.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/c29%2Fimage-221page13-0400b74c-f63a-4c98-b7a8-fba1f14dea89.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/fc6f59df-8658-4dc6-94a0-deeee73791c8/iiif/canvas/p16",
+              "label": "Page 14 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/d62%2Fimage-221page14-c138f441-5f19-44c8-933a-d20ab163eacf.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/d62%2Fimage-221page14-c138f441-5f19-44c8-933a-d20ab163eacf.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/dc1fa3b8-5d08-4958-ac32-2be489b052fb/iiif/canvas/p17",
+              "label": "Page 15 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/02b%2Fimage-221page15-7fe6cea0-90b1-4901-bdc4-31fb43db5aa1.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/02b%2Fimage-221page15-7fe6cea0-90b1-4901-bdc4-31fb43db5aa1.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/dfa93140-441a-4b67-8e0c-1f8920f2bee8/iiif/canvas/p18",
+              "label": "Page 16 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/678%2Fimage-221page16-61798508-32cc-43ea-b8ab-ff29691262e2.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/678%2Fimage-221page16-61798508-32cc-43ea-b8ab-ff29691262e2.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/3aa092e6-23fe-4273-ba2a-8fbb5228dcf2/iiif/canvas/p19",
+              "label": "Page 17 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/06e%2Fimage-221page17-a4ae0347-d4eb-472e-921f-5fdb6a66aaf5.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/06e%2Fimage-221page17-a4ae0347-d4eb-472e-921f-5fdb6a66aaf5.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/272285c8-1ec0-4d8d-a69b-6ea22639b6fd/iiif/canvas/p20",
+              "label": "Page 18 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/702%2Fimage-221page18-597cbb50-e8af-42d6-82de-6d6dc97d4818.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/702%2Fimage-221page18-597cbb50-e8af-42d6-82de-6d6dc97d4818.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/f1f305da-3931-4b26-bb70-36480e359031/iiif/canvas/p21",
+              "label": "Page 19 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/c66%2Fimage-221page19-ba745fd9-bb40-4be1-a757-ce1004e4a24b.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/c66%2Fimage-221page19-ba745fd9-bb40-4be1-a757-ce1004e4a24b.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/92c42e81-da65-4263-97ce-9593d3225558/iiif/canvas/p22",
+              "label": "Page 20 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/5bd%2Fimage-221page20-fba7f820-3bfa-4010-aa60-39c1343bf22b.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/5bd%2Fimage-221page20-fba7f820-3bfa-4010-aa60-39c1343bf22b.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/54501cc8-e944-4707-97c1-cb00c2a1fbfd/iiif/canvas/p23",
+              "label": "Page 21 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/b17%2Fimage-221page21-6b78a6e1-a407-4e94-9b45-0d99255432e6.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/b17%2Fimage-221page21-6b78a6e1-a407-4e94-9b45-0d99255432e6.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/53799347-2253-4ac0-9add-f7ed56025e24/iiif/canvas/p24",
+              "label": "Page 22 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/0d3%2Fimage-221page22-276b656a-4919-4556-8fe6-c03235a4e90a.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/0d3%2Fimage-221page22-276b656a-4919-4556-8fe6-c03235a4e90a.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/c570ae47-11f9-40ae-887f-722baf0d441a/iiif/canvas/p25",
+              "label": "Page 23 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/a16%2Fimage-221page23-fce4438d-5f29-47b8-942d-6a557c073d93.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/a16%2Fimage-221page23-fce4438d-5f29-47b8-942d-6a557c073d93.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/87301c2d-260e-4a66-8086-71f79d488778/iiif/canvas/p26",
+              "label": "Page 24 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/3c1%2Fimage-221page24-20e3ea22-cec5-4b0d-a767-aad058456243.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/3c1%2Fimage-221page24-20e3ea22-cec5-4b0d-a767-aad058456243.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/61f8f93b-dd67-4cac-b075-de19ccc330e3/iiif/canvas/p27",
+              "label": "Page 25 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/f64%2Fimage-221page25-00c1f537-5dd7-4143-8755-103562596eea.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/f64%2Fimage-221page25-00c1f537-5dd7-4143-8755-103562596eea.jp2",
+              "georeferenced": true,
+              "annotationId": "https://annotations.allmaps.org/maps/5f1e72fea23d2584",
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/35d2346b-6c03-4a35-996c-3a87ceecc28f/iiif/canvas/p28",
+              "label": "Page 26 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/2be%2Fimage-221page26-2b03c5a2-2f66-415e-8fab-7f1931b6f4f8.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/2be%2Fimage-221page26-2b03c5a2-2f66-415e-8fab-7f1931b6f4f8.jp2",
+              "georeferenced": true,
+              "annotationId": "https://annotations.allmaps.org/maps/373bc78fa45b9b32",
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/b332efa0-4080-4361-aa1c-ba7c054ac105/iiif/canvas/p29",
+              "label": "Page 27 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/33b%2Fimage-221page27-8a00fb13-8fd7-4362-bb2c-080a308245e9.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/33b%2Fimage-221page27-8a00fb13-8fd7-4362-bb2c-080a308245e9.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/49c878c5-4759-4de1-89eb-f61bf96109ec/iiif/canvas/p30",
+              "label": "Page 28 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/84a%2Fimage-221page28-9674c53d-52df-443d-b84b-afd7c428088a.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/84a%2Fimage-221page28-9674c53d-52df-443d-b84b-afd7c428088a.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/14ce853f-089e-440c-a469-74afab9eecd3/iiif/canvas/p31",
+              "label": "Page 29 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/531%2Fimage-221page29-a4e0e055-96f5-400d-8dd3-bd8adfae2273.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/531%2Fimage-221page29-a4e0e055-96f5-400d-8dd3-bd8adfae2273.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/f50b33fc-8bc4-41f8-a2b3-310faa2dbe66/iiif/canvas/p32",
+              "label": "Page 30 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/10f%2Fimage-221page30-b13ffff6-0a9e-45c9-8c1f-074d1778d308.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/10f%2Fimage-221page30-b13ffff6-0a9e-45c9-8c1f-074d1778d308.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/633a63da-eded-4b08-840d-62b73b45797b/iiif/canvas/p33",
+              "label": "Page 31 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/236%2Fimage-221page31-cdbd032e-db4b-4cdd-9a64-773bb6a66874.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/236%2Fimage-221page31-cdbd032e-db4b-4cdd-9a64-773bb6a66874.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/e3c851c3-8d8d-4302-a5dd-767f6b0d70a5/iiif/canvas/p34",
+              "label": "Page 32 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/592%2Fimage-221page32-58e32c95-e0d6-4ddd-a261-8381c7d9c127.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/592%2Fimage-221page32-58e32c95-e0d6-4ddd-a261-8381c7d9c127.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/da370017-b384-40ed-bb4e-1d3a582bdcc6/iiif/canvas/p35",
+              "label": "Page 33 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/5ad%2Fimage-221page33-3badf8f0-380f-40b1-ba31-d938b6222c1c.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/5ad%2Fimage-221page33-3badf8f0-380f-40b1-ba31-d938b6222c1c.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/01ce1944-065f-4792-beab-5039c496490a/iiif/canvas/p36",
+              "label": "Page 34 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/a51%2Fimage-221page34-1c13bebf-d912-4e05-91e5-3dda0216aa8d.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/a51%2Fimage-221page34-1c13bebf-d912-4e05-91e5-3dda0216aa8d.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/c8e0c7ed-1f5b-4bbc-9821-75a6a8d3ce53/iiif/canvas/p37",
+              "label": "Page 35 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/56d%2Fimage-221page35-a5d95feb-33c1-452d-a0fd-eddb7a3e132f.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/56d%2Fimage-221page35-a5d95feb-33c1-452d-a0fd-eddb7a3e132f.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/b3ccdb95-af8a-468a-ae1a-2ac79864b22f/iiif/canvas/p38",
+              "label": "Page 36 of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/034%2Fimage-221page36-ec3eddd7-8eaf-4b8e-9569-c37ea8edfbc4.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/034%2Fimage-221page36-ec3eddd7-8eaf-4b8e-9569-c37ea8edfbc4.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/053f76b3-98af-4150-87b5-93e9d52f000f/iiif/canvas/p39",
+              "label": "Back Cover of Bessemer-Vandiver folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/1f3%2Fimage-221backcover-d7f05f99-8a30-4480-99d6-7025b5911ab4.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/1f3%2Fimage-221backcover-d7f05f99-8a30-4480-99d6-7025b5911ab4.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            }
+          ],
+          "incomplete": false
+        },
+        {
+          "id": "https://digitalcollections.library.tamu.edu/do/a8780a7f-4075-4800-bbbb-6d280ad413cc/metadata/iiifmanifest/default.jsonld",
+          "label": "Bidwell Bar folio, California",
+          "canvases": [
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/3e743220-fade-4bb4-aa95-514c5e688ffc/iiif/canvas/p1",
+              "label": "Front Cover of Bidwell Bar folio, California",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/3bb%2Fimage-043frontcover-f04f4146-f791-4a68-aeeb-67444f6e9618.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/3bb%2Fimage-043frontcover-f04f4146-f791-4a68-aeeb-67444f6e9618.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/9fa764aa-7960-4ebb-a1c1-fbd8a660ae30/iiif/canvas/p2",
+              "label": "Inside Front of Bidwell Bar folio, California",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/2df%2Fimage-043insidefront-b39d3ac2-be78-4024-a9c7-c554cae6c83c.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/2df%2Fimage-043insidefront-b39d3ac2-be78-4024-a9c7-c554cae6c83c.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/2d76b7ff-3930-44a0-a9a9-9edf44defa01/iiif/canvas/p3",
+              "label": "Page 1 of Bidwell Bar folio, California",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/37b%2Fimage-043pg01-bfaf0527-d7e5-4041-b50b-18c6388cccef.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/37b%2Fimage-043pg01-bfaf0527-d7e5-4041-b50b-18c6388cccef.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/c110c84f-226f-4ba7-ba02-015c210316aa/iiif/canvas/p4",
+              "label": "Page 2 of Bidwell Bar folio, California",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/9d7%2Fimage-043pg02-ac5a2a58-4aae-403e-8d83-aa8d749956d7.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/9d7%2Fimage-043pg02-ac5a2a58-4aae-403e-8d83-aa8d749956d7.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/c95f2f53-8738-4fc6-b857-322f98c38520/iiif/canvas/p5",
+              "label": "Page 3 of Bidwell Bar folio, California",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/3b1%2Fimage-043pg03-09bed448-6b7f-47e4-9e95-93e80595445f.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/3b1%2Fimage-043pg03-09bed448-6b7f-47e4-9e95-93e80595445f.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/44b23276-77ff-461e-8fa0-8469a52059cd/iiif/canvas/p6",
+              "label": "Page 4 of Bidwell Bar folio, California",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/031%2Fimage-043pg04-8f8a9e43-4403-4ef4-9a55-0f71326e82b3.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/031%2Fimage-043pg04-8f8a9e43-4403-4ef4-9a55-0f71326e82b3.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/d605cef3-a123-4c1f-bd9c-1ab66fe495af/iiif/canvas/p7",
+              "label": "Page 5 of Bidwell Bar folio, California",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/197%2Fimage-043pg05-4ad0d2bb-f0bd-4703-b577-525aa24f6fab.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/197%2Fimage-043pg05-4ad0d2bb-f0bd-4703-b577-525aa24f6fab.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/56bb36ec-c88b-4802-ac42-cce54783d971/iiif/canvas/p8",
+              "label": "Page 6 of Bidwell Bar folio, California",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/c4e%2Fimage-043pg06-ed179cce-3f3d-497b-bac4-3c7bd7bc48b2.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/c4e%2Fimage-043pg06-ed179cce-3f3d-497b-bac4-3c7bd7bc48b2.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/887696d7-ad6d-46e6-ab56-2250e471053c/iiif/canvas/p9",
+              "label": "Page 7 of Bidwell Bar folio, California",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/148%2Fimage-043pg07-cac73bcd-9033-4f17-81eb-c1d78c5bdb8f.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/148%2Fimage-043pg07-cac73bcd-9033-4f17-81eb-c1d78c5bdb8f.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/9b2cbcb0-3dc8-409d-9ddd-5a2f00c37cea/iiif/canvas/p10",
+              "label": "Page 8 of Bidwell Bar folio, California",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/974%2Fimage-043pg08-a623d131-4492-4f07-b15f-0d9cc03321b9.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/974%2Fimage-043pg08-a623d131-4492-4f07-b15f-0d9cc03321b9.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/2c658b46-606a-49f0-9923-545bd5fc175f/iiif/canvas/p11",
+              "label": "Page 9 of Bidwell Bar folio, California",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/24a%2Fimage-043pg09-572d8e66-c76b-4180-b935-e8ec6c49619a.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/24a%2Fimage-043pg09-572d8e66-c76b-4180-b935-e8ec6c49619a.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            }
+          ],
+          "incomplete": false
+        },
+        {
+          "id": "https://digitalcollections.library.tamu.edu/do/42342a36-c11c-461d-8ec3-774e6337052c/metadata/iiifmanifest/default.jsonld",
+          "label": "Big Trees folio, California",
+          "canvases": [
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/5e9d3e07-7629-435e-8314-1dbaf995f57d/iiif/canvas/p1",
+              "label": "Front Cover of Big Trees folio, California",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/0f6%2Fimage-051frontcover-55c2a963-3bc7-4480-a2ab-5479dd6594bc.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/0f6%2Fimage-051frontcover-55c2a963-3bc7-4480-a2ab-5479dd6594bc.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/8a301caf-e379-4d2b-b847-6067ed454ce3/iiif/canvas/p2",
+              "label": "Inside Front of Big Trees folio, California",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/def%2Fimage-051insidefront-1d3a0b71-46c2-4294-b8d4-33a8119a8694.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/def%2Fimage-051insidefront-1d3a0b71-46c2-4294-b8d4-33a8119a8694.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/3434bdbf-47c3-4971-9051-334ed969327c/iiif/canvas/p3",
+              "label": "Page 1 of Big Trees folio, California",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/96c%2Fimage-051pg01-baf42ba8-df65-4a35-aac6-31c0bd9c4ef2.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/96c%2Fimage-051pg01-baf42ba8-df65-4a35-aac6-31c0bd9c4ef2.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/8dcfd8c8-b8a4-497c-a625-99b40f4ec160/iiif/canvas/p4",
+              "label": "Page 2 of Big Trees folio, California",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/bae%2Fimage-051pg02-57bd257d-156a-4393-9cd3-9f18b1592ce0.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/bae%2Fimage-051pg02-57bd257d-156a-4393-9cd3-9f18b1592ce0.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/8ea26e1a-002a-4aab-a7e3-341379b3a04a/iiif/canvas/p5",
+              "label": "Page 3 of Big Trees folio, California",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/4ee%2Fimage-051pg03-47214d25-50df-4576-93cb-6cd2a9b28b64.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/4ee%2Fimage-051pg03-47214d25-50df-4576-93cb-6cd2a9b28b64.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/2ad6f090-9e15-4d94-ab04-a0f5e4371c32/iiif/canvas/p6",
+              "label": "Page 4 of Big Trees folio, California",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/412%2Fimage-051pg04-55df354a-10ac-4ce2-aa7f-da6f95825bdc.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/412%2Fimage-051pg04-55df354a-10ac-4ce2-aa7f-da6f95825bdc.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/3d715563-9a87-422e-8f73-fae118ac1291/iiif/canvas/p7",
+              "label": "Page 5 of Big Trees folio, California",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/354%2Fimage-051pg05-587c8061-079c-4fca-ab51-6d1aab8e5949.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/354%2Fimage-051pg05-587c8061-079c-4fca-ab51-6d1aab8e5949.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/56068948-7e13-44f6-a162-abb2fca72fb8/iiif/canvas/p8",
+              "label": "Page 6 of Big Trees folio, California",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/803%2Fimage-051pg06-75db6e66-3d75-474a-876a-ff3215af26b8.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/803%2Fimage-051pg06-75db6e66-3d75-474a-876a-ff3215af26b8.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/6f5af1cc-c58b-4d53-8ab0-b9b5d9e6cb80/iiif/canvas/p9",
+              "label": "Page 7 of Big Trees folio, California",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/5a6%2Fimage-051pg07-6e91cd41-1d52-40b1-adb9-f17b854a253a.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/5a6%2Fimage-051pg07-6e91cd41-1d52-40b1-adb9-f17b854a253a.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/ed25476b-96ea-4e7f-95fa-826dcc9c6e38/iiif/canvas/p10",
+              "label": "Page 8 of Big Trees folio, California",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/822%2Fimage-051pg08-05c17de3-a5cf-4b75-93e1-17c816f225f2.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/822%2Fimage-051pg08-05c17de3-a5cf-4b75-93e1-17c816f225f2.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/81fb3843-db6c-4d1d-a379-2a5489dd1f9a/iiif/canvas/p11",
+              "label": "Page 9 of Big Trees folio, California",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/1eb%2Fimage-051pg09-8966a9db-9dcb-49ea-9afc-5f47befef57f.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/1eb%2Fimage-051pg09-8966a9db-9dcb-49ea-9afc-5f47befef57f.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/c7243695-aa06-4c2d-9b63-eca787bec50a/iiif/canvas/p12",
+              "label": "Page 10 of Big Trees folio, California",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/423%2Fimage-051pg10-c52cb57c-c60e-478c-ac24-f9cc98b39522.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/423%2Fimage-051pg10-c52cb57c-c60e-478c-ac24-f9cc98b39522.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/b473858a-84b8-4a37-a28c-9c6cef694758/iiif/canvas/p13",
+              "label": "Page 11 of Big Trees folio, California",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/7b0%2Fimage-051pg11-89c6ab61-09af-437c-b6e8-e72e89c0cd91.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/7b0%2Fimage-051pg11-89c6ab61-09af-437c-b6e8-e72e89c0cd91.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/3176207a-3f81-4d16-87ab-3cbf27fa15aa/iiif/canvas/p14",
+              "label": "Page 12 of Big Trees folio, California",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/863%2Fimage-051pg12-5d54fb4e-bc83-456f-bfb2-d6c74a22114d.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/863%2Fimage-051pg12-5d54fb4e-bc83-456f-bfb2-d6c74a22114d.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/0785e1d9-cfc0-4bfd-9251-4181fa5dbeac/iiif/canvas/p15",
+              "label": "Page 13 of Big Trees folio, California",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/bf9%2Fimage-051pg13-2801e96f-fc85-451a-becb-083fc21e5a87.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/bf9%2Fimage-051pg13-2801e96f-fc85-451a-becb-083fc21e5a87.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            }
+          ],
+          "incomplete": false
+        },
+        {
+          "id": "https://digitalcollections.library.tamu.edu/do/ea14c08f-70a3-46ec-9a60-5f9e69e9d998/metadata/iiifmanifest/default.jsonld",
+          "label": "Birmingham folio, Alabama",
+          "canvases": [
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/116e3d00-d2d1-4aed-bc69-1c2649144f17/iiif/canvas/p1",
+              "label": "Front Cover of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/fdd%2Fimage-175frontcover-59c8b53e-181f-4061-8dcc-0c7312073e57.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/fdd%2Fimage-175frontcover-59c8b53e-181f-4061-8dcc-0c7312073e57.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/1550b3d6-6fff-481f-9135-08731a4c8c55/iiif/canvas/p2",
+              "label": "Inside Front of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/c77%2Fimage-175insidefront-2b247f22-3e0f-43a2-b021-8c4e230ce18d.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/c77%2Fimage-175insidefront-2b247f22-3e0f-43a2-b021-8c4e230ce18d.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/fc4da992-7b71-4923-ac04-e5aa27100588/iiif/canvas/p3",
+              "label": "Page 1 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/f71%2Fimage-175page01-7d03b731-ae98-4e2d-abb1-aa7551ded7a4.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/f71%2Fimage-175page01-7d03b731-ae98-4e2d-abb1-aa7551ded7a4.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/b0263e90-ad12-4659-9aa0-fd30775ca431/iiif/canvas/p4",
+              "label": "Page 2 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/f64%2Fimage-175page02-cbcdcae1-57d6-4eff-a468-6f9fd07f6a25.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/f64%2Fimage-175page02-cbcdcae1-57d6-4eff-a468-6f9fd07f6a25.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/266c7298-0896-4be4-aaf5-b5b86219ff30/iiif/canvas/p5",
+              "label": "Page 3 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/711%2Fimage-175page03-b391fe87-0dc1-4308-a6bb-0af522c0126a.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/711%2Fimage-175page03-b391fe87-0dc1-4308-a6bb-0af522c0126a.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/b34ccab2-7c21-45d5-a999-cfc7a125a227/iiif/canvas/p6",
+              "label": "Page 4 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/e3f%2Fimage-175page04-90ab59a1-7cc7-46ff-99cc-a11bda5a100b.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/e3f%2Fimage-175page04-90ab59a1-7cc7-46ff-99cc-a11bda5a100b.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/7304b8d0-b361-44d2-b1b4-75d3cff260ee/iiif/canvas/p7",
+              "label": "Page 5 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/11e%2Fimage-175page05-148359d7-8d1c-468d-ab70-cc798c820a6a.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/11e%2Fimage-175page05-148359d7-8d1c-468d-ab70-cc798c820a6a.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/0a203929-1326-4dda-8ebb-eb0c05029511/iiif/canvas/p8",
+              "label": "Page 6 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/1fe%2Fimage-175page06-2c116924-3880-45f1-b63d-c3fd307f2e9e.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/1fe%2Fimage-175page06-2c116924-3880-45f1-b63d-c3fd307f2e9e.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/50155602-3adb-4043-8fd6-077f0fec5600/iiif/canvas/p9",
+              "label": "Page 7 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/bae%2Fimage-175page07-cfc01bd7-606c-4537-8a9c-a4fbbecb7aa0.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/bae%2Fimage-175page07-cfc01bd7-606c-4537-8a9c-a4fbbecb7aa0.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/beb2af5d-a102-4d13-8967-d923d582eadf/iiif/canvas/p10",
+              "label": "Page 8 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/9b9%2Fimage-175page08-65859174-e445-4205-b31e-92b16e349ef1.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/9b9%2Fimage-175page08-65859174-e445-4205-b31e-92b16e349ef1.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/5b7de007-9ff1-42cb-8d88-60364edbd6e2/iiif/canvas/p11",
+              "label": "Page 9 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/8f8%2Fimage-175page09-1cd9d91e-4c55-4eff-822f-163d927359ba.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/8f8%2Fimage-175page09-1cd9d91e-4c55-4eff-822f-163d927359ba.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/b125e11e-66a7-4692-9bc8-49371a5749c3/iiif/canvas/p12",
+              "label": "Page 10 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/e32%2Fimage-175page10-bff961b6-2b95-47e3-948d-7599cb06fd32.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/e32%2Fimage-175page10-bff961b6-2b95-47e3-948d-7599cb06fd32.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/bb972f3c-b0cd-43cf-866e-2a0ee4a967f2/iiif/canvas/p13",
+              "label": "Page 11 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/e0f%2Fimage-175page11-fff431f4-e314-4c5c-94fa-461a28ce28c5.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/e0f%2Fimage-175page11-fff431f4-e314-4c5c-94fa-461a28ce28c5.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/19971c94-44e3-46a3-bf2f-9c0d155bbf21/iiif/canvas/p14",
+              "label": "Page 12 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/6d4%2Fimage-175page12-8f3445eb-6e34-485f-804d-73f115a2afa8.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/6d4%2Fimage-175page12-8f3445eb-6e34-485f-804d-73f115a2afa8.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/d92f573e-4363-400b-a98d-5f877127173f/iiif/canvas/p15",
+              "label": "Page 13 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/d90%2Fimage-175page13-a82a87f9-66bd-4fe8-a6e1-580f7cb1006f.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/d90%2Fimage-175page13-a82a87f9-66bd-4fe8-a6e1-580f7cb1006f.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/90713b52-608b-4a28-946a-d1fdd3531e0b/iiif/canvas/p16",
+              "label": "Page 14 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/61f%2Fimage-175page14-0ea1ab6b-bdb3-4833-aa8f-2a6466fbe7e7.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/61f%2Fimage-175page14-0ea1ab6b-bdb3-4833-aa8f-2a6466fbe7e7.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/320f2607-03a1-4f3a-96c9-8a29397652b5/iiif/canvas/p17",
+              "label": "Page 15 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/b08%2Fimage-175page15-8fde094b-1ba9-4198-a547-3a0b7554999f.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/b08%2Fimage-175page15-8fde094b-1ba9-4198-a547-3a0b7554999f.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/72162850-e937-411b-ae5e-a918fe6bd7ba/iiif/canvas/p18",
+              "label": "Page 16 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/7e9%2Fimage-175page16-96a669fa-ed58-4769-a161-033d1a0bdc5e.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/7e9%2Fimage-175page16-96a669fa-ed58-4769-a161-033d1a0bdc5e.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/b8a492ae-2fc5-46d5-b9dd-aebd55ed8635/iiif/canvas/p19",
+              "label": "Page 17 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/766%2Fimage-175page17-7eeaf18e-3918-447d-998b-b56689aa2388.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/766%2Fimage-175page17-7eeaf18e-3918-447d-998b-b56689aa2388.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/ab9df4ab-da63-4fed-bb7c-a73889c96867/iiif/canvas/p20",
+              "label": "Page 18 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/119%2Fimage-175page18-6c9b6618-feb6-4230-810a-f7c0cb5f6f18.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/119%2Fimage-175page18-6c9b6618-feb6-4230-810a-f7c0cb5f6f18.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/821b71b1-39f8-4961-97d5-503e7cd28e8d/iiif/canvas/p21",
+              "label": "Page 19 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/0aa%2Fimage-175page19-28bf3050-57d7-451e-a830-004691ecf51b.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/0aa%2Fimage-175page19-28bf3050-57d7-451e-a830-004691ecf51b.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/6ea70a4c-e70b-4b75-b03a-3210019bd8ea/iiif/canvas/p22",
+              "label": "Page 20 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/ac2%2Fimage-175page20-2f8083c3-da68-4d45-a609-0027a4c5b0ef.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/ac2%2Fimage-175page20-2f8083c3-da68-4d45-a609-0027a4c5b0ef.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/12796399-4076-4044-a2f7-2222fc8163d5/iiif/canvas/p23",
+              "label": "Page 21 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/aef%2Fimage-175page21-16a5342b-2e74-4138-ad34-deea9512f512.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/aef%2Fimage-175page21-16a5342b-2e74-4138-ad34-deea9512f512.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/c56ee7e3-d5f4-4326-9684-2b680877901c/iiif/canvas/p24",
+              "label": "Page 22 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/28e%2Fimage-175page22-6d19b48f-78d3-4a14-9fdc-131dca35b2be.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/28e%2Fimage-175page22-6d19b48f-78d3-4a14-9fdc-131dca35b2be.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/cd84bb7f-5b32-4b94-bc4b-7ab3d023d592/iiif/canvas/p25",
+              "label": "Page 23 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/6e1%2Fimage-175page23-c36a6e6d-6053-4b27-a209-b1f807259ed5.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/6e1%2Fimage-175page23-c36a6e6d-6053-4b27-a209-b1f807259ed5.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/c4f73dd5-544e-40e6-8ff6-d6979d8ef82f/iiif/canvas/p26",
+              "label": "Page 24 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/d1e%2Fimage-175page24-02eab5bd-5b1a-4a1a-b725-a8eea2fb3fb5.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/d1e%2Fimage-175page24-02eab5bd-5b1a-4a1a-b725-a8eea2fb3fb5.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/18858c68-8f58-433b-8cc8-d931e410af4e/iiif/canvas/p27",
+              "label": "Page 25 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/5b2%2Fimage-175page25-e1e11fde-52ec-4b33-8dbe-7a26897195bf.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/5b2%2Fimage-175page25-e1e11fde-52ec-4b33-8dbe-7a26897195bf.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/77a040bc-c166-4df0-ae3b-a49ad750fbfc/iiif/canvas/p28",
+              "label": "Page 26 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/11a%2Fimage-175page26-ba7cfb39-8ff7-499f-8cef-5fa037b2783a.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/11a%2Fimage-175page26-ba7cfb39-8ff7-499f-8cef-5fa037b2783a.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/dcf3a6b8-8433-4f21-8acb-a0e098b1c5e8/iiif/canvas/p29",
+              "label": "Page 27 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/0d0%2Fimage-175page27-6addcfad-3ba0-4c70-99db-88bcf8641a6d.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/0d0%2Fimage-175page27-6addcfad-3ba0-4c70-99db-88bcf8641a6d.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/2e4a4013-518a-4b64-8904-ca76fea4eba4/iiif/canvas/p30",
+              "label": "Page 28 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/c3a%2Fimage-175page28-adc1b387-4df9-4cbe-86a1-417227ea292f.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/c3a%2Fimage-175page28-adc1b387-4df9-4cbe-86a1-417227ea292f.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/2ba15687-e106-4f0e-ba9d-1aa658e58ce4/iiif/canvas/p31",
+              "label": "Page 29 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/360%2Fimage-175page29-c9fa552d-abf7-406c-a316-ce0ab3541561.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/360%2Fimage-175page29-c9fa552d-abf7-406c-a316-ce0ab3541561.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/41e0eca8-d657-4337-8b17-cd2cf92f725d/iiif/canvas/p32",
+              "label": "Page 30 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/c12%2Fimage-175page30-0e1f8a3d-dfdb-44af-a5bc-e8be239a953b.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/c12%2Fimage-175page30-0e1f8a3d-dfdb-44af-a5bc-e8be239a953b.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/7b93829e-83f8-4c20-b25c-dfe115fcf07c/iiif/canvas/p33",
+              "label": "Page 31 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/cde%2Fimage-175page31-d057adf5-7262-4dc6-b090-1f02136b7caa.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/cde%2Fimage-175page31-d057adf5-7262-4dc6-b090-1f02136b7caa.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/2c679f5e-8743-4aca-ba64-6c53249dfc04/iiif/canvas/p34",
+              "label": "Page 32 of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/06b%2Fimage-175page32-57d9b6cd-0077-4dea-aad0-094d42618e96.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/06b%2Fimage-175page32-57d9b6cd-0077-4dea-aad0-094d42618e96.jp2",
+              "georeferenced": false,
+              "annotationId": null,
+              "hasMap": null,
+              "notes": ""
+            },
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/2dcb6acc-0878-49ba-b0f7-1c8df24965f2/iiif/canvas/p35",
+              "label": "Back Cover of Birmingham folio, Alabama",
+              "thumbnail": "https://digitalcollections.library.tamu.edu/iiif/2/aac%2Fimage-175backcover-1745aaa2-8d27-400a-b391-e1ecab815c0d.jp2/full/240,/0/default.jpg",
+              "imageServiceId": "https://digitalcollections.library.tamu.edu/iiif/2/aac%2Fimage-175backcover-1745aaa2-8d27-400a-b391-e1ecab815c0d.jp2",
               "georeferenced": false,
               "annotationId": null,
               "hasMap": null,
